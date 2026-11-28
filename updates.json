@@ -91,10 +91,15 @@
       "url": "https://app.gumroad.com/library"
     },
     "ReplayDownloader": {
-      "version": "1.0.0.6",
-      "date": "2026-11-22",
+      "version": "1.0.0.7",
+      "date": "2026-11-28",
       "notes": [
-        "Control Center: every Omen tool now sits under one Omen Indicators line",
+        "Now called Omen Replay: Control Center → Tools → Omen Indicators → Replay",
+        "A new, simpler window in the Omen look, with every Omen skin",
+        "Update all: one click fetches every missing day on your contracts, and new front months are added for you",
+        "Click a contract to see its whole life as a calendar and pick days to download",
+        "Add contracts with Browse; the ✕ on a row takes one off",
+        "No more checking first: it looks at what is on your PC every time it opens",
         "After importing, while flat: reload every chart with an Omen tool (F5) or restart NinjaTrader"
       ],
       "url": "https://app.gumroad.com/library"
