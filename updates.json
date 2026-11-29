@@ -1,10 +1,12 @@
 {
   "products": {
     "TradingDash": {
-      "version": "1.0.2.1",
-      "date": "2026-11-22",
+      "version": "1.0.2.2",
+      "date": "2026-11-29",
       "notes": [
-        "Control Center: every Omen tool now sits under one Omen Indicators line",
+        "Firm plans stay current: prop firm rules now come from omenindicators.com, checked every day, with no new download",
+        "New firms in the plan list: Topstep, DayTraders.com, Earn2Trade and Purdia Capital",
+        "Your saved account rules are never changed for you: when a firm changes a plan, Account rules shows what changed, with UPDATE",
         "After importing, while flat: reload every chart with an Omen tool (F5) or restart NinjaTrader"
       ],
       "url": "https://app.gumroad.com/library",
@@ -15,10 +17,10 @@
       "fits": "OmenAccounts,PositionSizer",
       "lic": "OmenDash",
       "asm": "BcnzTradingDash",
-      "dll": "https://github.com/omenindicators/omen-updates/releases/download/TradingDash-1.0.2.1/BcnzTradingDash_NT8_1.0.2.1.dll",
-      "sha256": "4839d8c036938ff6b00cbe58ccacdcddaa85352096ca39fa1a4488b27dfb9cdd",
-      "size": "5212160",
-      "sig": "kIHqSNOduNN23qRZtHqtNr2ULs9tP3mMf1qm34+wsibUHUKyVYBLboSvZ87TMRvk0ytsEhysirUidgsEpe7jIwhvMPQO4x6boH7MAb50uLhEHh63qED34JoZbbJ0qH28cANUx+l78RF9uCDSOFwN3hJHd+BQX6XEkR1XgkMyxBvN+eJjjk9WYOase/AeEov9NDEvR71O+AB9dug/4/aYqlz3KzldJpo2ch20ILezDoLogUqs6Hh5OO6osI/GCr86YbET0EG5abJIYO0ME9skA6Zrd8ergzstn7je7YRNaOJrxaBy584Iwqq97nazZK9T40V38m6mC4eIP6sm3fUvH/kzZkHZrFqdThkY8pbZdMLqUDmgVRnC7kUjQr8lSR+RJ8TszrpYHfdUqYELp6A3Ll4Km5PCG6A98hrF7kAfzQrullDlZzgZqyp3ZPQa+WoJEfOQYb6ka5evKkYWnxUdRS6OjdhJcUpgp19ff3pmGcQRCmb3GUPZ4Ba5IPsfCoAM"
+      "dll": "https://github.com/omenindicators/omen-updates/releases/download/TradingDash-1.0.2.2/BcnzTradingDash_NT8_1.0.2.2.dll",
+      "sha256": "3065af1f701bccebdd2eca347687a8933d42ee77e2616f7d7d5545674967ccbb",
+      "size": "5224960",
+      "sig": "qzJIAyrHUMxzy+3shlVzfJy0+rcARVHAQwyS0WzvHiGhVqB+PQo1ezR0ieLPQDxPlWT1D97j/JRqSLHsP/MyDBQM7wRinlbPPdv2PfXdiZbsAXPJ/WSrTWQRF/Nw+Lf2R/1u3XGJfXfDnDvl7rjyiDvNHAZrE/guWmRLbLEsGc9WaqYB0Gb8QEZjS0eZ77g8EJLWDZbrvmr5w8ckp2pzgt8whwSNrWrNtB2JgGxitkxEVSrp9Rg3rseuOgtoMVLCkF91DpoFvFK/TTRZU80nHmCvycgnnHggkG4KAX0iV8xMs4+glP1+2oIKx5vePrlCPQE2rhaT+mVdciw+wn/Q9J+Te3dU0djyrmcfhXDy/utFb+Mr+VBt2R/c6b/1lkzwqNl0z4frHP7z9+1Yo8XkCKZahIOo6lOlJrjM3L7MwVFWYdhuT4UuiIbZcXitzcAXWgER9qsDtOoh83K6SSXsXSdRDNt5vpaIzhnVFJOb3yVeLFtgLCbK/G9M62bwE7en"
     },
     "FPO": {
       "version": "1.0.1.0",
@@ -52,21 +54,13 @@
       "sig": "H6JzXdL7t5z/tsjrY/QVV2y4XxNVOtQwhEd9Phnfw4kjSzkfN26w07AW00TCJjMz74erXbBTbAVrDROKUq9BF8I5vxFCG/uDrVhyZbc1BvtP4SwPLYYXoFvWjx7ENppEGlC3rwF2l3ctQZj3rGjZvyeN4bs0Y5LOKE9jh4yuLfRtpj3Xw0I1rZ95U2pmynH3ApUV+ncyIHulnXoapbe+eg3J2aOm8a2PehuYVLaZS4Ua61cBtbZN46YiuzLVffnRsob1VBmQb4pdpT6tXhu9E/vP5HKbqAsOVSA5FZlamv2HjgZ6Tg8X1VTw6L042mGhEcc49xrbQT1nfn1ZtdDs0F4uwVkQnZLE7bGUZJvzNQNUynIY4FkQjBY/9tHWLqfwTW66znIyGElfEOUAK1t+hTblzt2bJhYcfkvJbh9VZpNx8UUKDJQkIPD2WNuOeLtZncj53YhxSOvsgfIzfailZ7o2IRAEpTFb50MuI4kW9VWWFPxUbumdAECgJ2oSe+ab"
     },
     "PositionSizer": {
-      "version": "1.0.2.5",
-      "date": "2026-11-27",
+      "version": "1.0.2.6",
+      "date": "2026-11-29",
       "notes": [
-        "The Keep using Omen Sync window shows the current $399 list price",
-        "Clearer help: the ENTRY key names what the next click switches to, and the Then follow setting describes all five trail ways",
-        "Trailing stop: new ways to follow the price (BAR LOWS, ATR, SWINGS), plus STAYS THERE and up to three more moves before it trails",
-        "Trailing stop can wait for target 1 to fill, and TRADE shows plainly when it starts and what it's doing",
-        "Tightening the trail never sends a stop past the market: it parks 2 ticks from price (STOP HELD)",
-        "New entry: AT BAR CLOSE, including BOTH (OCO) to straddle the bar's high and low",
-        "New: CHASE for limit entries: the limit follows a running price, up to a cap you set",
-        "New: ADD TARGETS in a trade that has none, on the master and every copy account",
-        "Copy accounts: a copy whose stop is refused now closes at once; REVERSE and FLATTEN ALL no longer close a copy twice",
-        "Fixed: a rare NinjaTrader freeze with linked stops on a split mini / micro trade",
-        "In a trade the dashboard no longer grows: details open in a card over it",
-        "New skin: Crisp, a high-contrast near-black display (Customize > SKIN)",
+        "Firm plans stay current: the account guard's plans now come from omenindicators.com, checked every day, with no new download",
+        "New firms: Topstep, DayTraders.com, Earn2Trade and Purdia Capital",
+        "Pick a plan is easier: one step at a time, every firm on screen at once, account sizes as an Eval / Funded table, and it reopens where you left it",
+        "A plan already set on an account is never changed for you: when the firm changes it, RE-APPLY shows what changed",
         "After importing, while flat: reload every chart with an Omen tool (F5) or restart NinjaTrader"
       ],
       "url": "https://app.gumroad.com/library",
@@ -77,10 +71,10 @@
       "fits": "OmenAccounts,TradingDash,OmenRack",
       "lic": "PositionSizer",
       "asm": "BcnzPositionSizer",
-      "dll": "https://github.com/omenindicators/omen-updates/releases/download/PositionSizer-1.0.2.5/BcnzPositionSizer_NT8_1.0.2.5.dll",
-      "sha256": "42a684780dcc568946afc080df7813246cac25507377ee16405705083b9e9831",
-      "size": "5814784",
-      "sig": "T8mxqCw/2DpNccXUaLyEia532hvCCxm0eJodz0w5QAJ7xhAlPdB6853fms6AC1Pu/Jh0ov71AHHk6IgsqfOfR8XuQ+nKPWNt6ulQDTWrWgmqTAvRrcBZt8eO1VCsDcNk6OOQRO5zIrN0UIiLM5NEknBOtMtWU7kuOhqhRUXZZm9DRBRf5DEBfT+Nk9aBXPhV2H84P0f2xJDllboMkg04n1hJndF2Bh7/wUIccNP8F0LgpagrvBZQ0BxomJsvnRbKknXY4HoCfdHXQxF+4Uggx7UtaDvwyCXolxhJfdRmDS6uG8a0kpgpJSu6zGl8BAWd2+R35Ou/6jap06UwYLtmStFA4iLaPzXtHWZ7XpnZcZn9Ohx11bE3v2EIKm07qbIPcKY1i3h3I0pjcXT6IYioR6dJqGM5sb6rXd/Ux/shktb4gDYYqKya8jSDK40YWv2+w9uDu1eZITKRbVUgKYp78YeNel/sjuNEG835Ut3iJOZJ8iRyZOjblKMPsNjAVDct"
+      "dll": "https://github.com/omenindicators/omen-updates/releases/download/PositionSizer-1.0.2.6/BcnzPositionSizer_NT8_1.0.2.6.dll",
+      "sha256": "133bec30b474e130584a6376048265fccf7a5d48611b2de77d6ac7f307b7870d",
+      "size": "5832192",
+      "sig": "ADBpfVzjDhSsqS3IlY/XBJkN0eMN9IvmSaxPpg1IHTlX5KcOf+t7L0XNqKNKOI1EBW9S9l87daMhWiQgzQ2egMKoTI65LPiaBnV3TkETj1G4hglmcvnc270jNiPMaBb4QoDTpLpIop1HEeMoFChXaTi04Wcb2CIjAb0AbcP07LKofyEZEIm/ZSX986xm9hMpqmOchPsUHrfEFWtKsPLPkeJfgZUYKOsbic5FuvXFJKNX1lhTeBjQFebtimHVh1X7DGt8o0nVjzQrfSA5QDOjUdGOirL0tR/UijIzV6sqASQIarUCO0h/asejp3vIizb8KvC9BTLNS4cNLz1jJpJ2fV8XG3aoFggXhMXWj3iWDmzZQE/YjDsFFztVYHJqXid5kMRBrMteEc/seU+nTzYnDsM0kX02ZuW+1wmmGAQHWpxnk7OVw4LFreBVv3PglA+5sbHF+/aco21lrCa/9tFq9GZ26xIrVcJxdyHw2GIgbKSf6RIlv/F8G6K+Votvuwnp"
     },
     "DRWindow": {
       "version": "1.0.0.9",
