@@ -54,13 +54,11 @@
       "sig": "H6JzXdL7t5z/tsjrY/QVV2y4XxNVOtQwhEd9Phnfw4kjSzkfN26w07AW00TCJjMz74erXbBTbAVrDROKUq9BF8I5vxFCG/uDrVhyZbc1BvtP4SwPLYYXoFvWjx7ENppEGlC3rwF2l3ctQZj3rGjZvyeN4bs0Y5LOKE9jh4yuLfRtpj3Xw0I1rZ95U2pmynH3ApUV+ncyIHulnXoapbe+eg3J2aOm8a2PehuYVLaZS4Ua61cBtbZN46YiuzLVffnRsob1VBmQb4pdpT6tXhu9E/vP5HKbqAsOVSA5FZlamv2HjgZ6Tg8X1VTw6L042mGhEcc49xrbQT1nfn1ZtdDs0F4uwVkQnZLE7bGUZJvzNQNUynIY4FkQjBY/9tHWLqfwTW66znIyGElfEOUAK1t+hTblzt2bJhYcfkvJbh9VZpNx8UUKDJQkIPD2WNuOeLtZncj53YhxSOvsgfIzfailZ7o2IRAEpTFb50MuI4kW9VWWFPxUbumdAECgJ2oSe+ab"
     },
     "PositionSizer": {
-      "version": "1.0.2.6",
+      "version": "1.0.2.7",
       "date": "2026-11-29",
       "notes": [
-        "Firm plans stay current: the account guard's plans now come from omenindicators.com, checked every day, with no new download",
-        "New firms: Topstep, DayTraders.com, Earn2Trade and Purdia Capital",
-        "Pick a plan is easier: one step at a time, every firm on screen at once, account sizes as an Eval / Funded table, and it reopens where you left it",
-        "A plan already set on an account is never changed for you: when the firm changes it, RE-APPLY shows what changed",
+        "Pick a plan lists only firms whose accounts trade on NinjaTrader: Topstep, Alpha Futures, Funded Futures Network and DayTraders.com are no longer offered there",
+        "The daily firm list keeps this current as firms add or drop NinjaTrader, with no new download",
         "After importing, while flat: reload every chart with an Omen tool (F5) or restart NinjaTrader"
       ],
       "url": "https://app.gumroad.com/library",
@@ -71,10 +69,10 @@
       "fits": "OmenAccounts,TradingDash,OmenRack",
       "lic": "PositionSizer",
       "asm": "BcnzPositionSizer",
-      "dll": "https://github.com/omenindicators/omen-updates/releases/download/PositionSizer-1.0.2.6/BcnzPositionSizer_NT8_1.0.2.6.dll",
-      "sha256": "133bec30b474e130584a6376048265fccf7a5d48611b2de77d6ac7f307b7870d",
-      "size": "5832192",
-      "sig": "ADBpfVzjDhSsqS3IlY/XBJkN0eMN9IvmSaxPpg1IHTlX5KcOf+t7L0XNqKNKOI1EBW9S9l87daMhWiQgzQ2egMKoTI65LPiaBnV3TkETj1G4hglmcvnc270jNiPMaBb4QoDTpLpIop1HEeMoFChXaTi04Wcb2CIjAb0AbcP07LKofyEZEIm/ZSX986xm9hMpqmOchPsUHrfEFWtKsPLPkeJfgZUYKOsbic5FuvXFJKNX1lhTeBjQFebtimHVh1X7DGt8o0nVjzQrfSA5QDOjUdGOirL0tR/UijIzV6sqASQIarUCO0h/asejp3vIizb8KvC9BTLNS4cNLz1jJpJ2fV8XG3aoFggXhMXWj3iWDmzZQE/YjDsFFztVYHJqXid5kMRBrMteEc/seU+nTzYnDsM0kX02ZuW+1wmmGAQHWpxnk7OVw4LFreBVv3PglA+5sbHF+/aco21lrCa/9tFq9GZ26xIrVcJxdyHw2GIgbKSf6RIlv/F8G6K+Votvuwnp"
+      "dll": "https://github.com/omenindicators/omen-updates/releases/download/PositionSizer-1.0.2.7/BcnzPositionSizer_NT8_1.0.2.7.dll",
+      "sha256": "121bd3b32117ce9f42bc6003c61e422c7088425c20657efafd8e8bc597a624ce",
+      "size": "5833728",
+      "sig": "oQLE0HnTawR2BjyQs2Sz0UXZi3RrwKVHVeT8qyUzhA+lXAZnSWqwKyvSWbyBT44lIXHP2OGfQbAHAr1bMEKGnU1MXc4xqm3POk4d9jfFhwwN0+O10iHGpDbxHmvRbyHlE5TwAYKcNPMpZ4byPa3VtRn1Taif2LFCCVLJG0ll9sm1eJ82ot2bzra9gsxAcv15Z/+6WmJVcNyMrYs30xBqZXCdBgdKZupSkQhG5X+6kDEPHyzLViOPfa2y7MKmwkN/rxrRDclwu6wPq2J8BJGKlAT0U//ckTre19IBlxs1ylZPLLTI5Y9wuAMsCAX+34+wWc8HlJRh7+WccXCoKd4Yt2w32qVraZmmXNATiYhOdpuO2+1grNRq6ZdwVVr6UL3ZX76n+3yiLvGV0Xm/V30AU51Xz2xiK62kNKsWpr1QksEIz/hz2A8hrBkp3vIsh9ZBOKCldpJxADWCjfrwk3CzKoaWjrWg9FXie5eE4UwmUURP368PqQKQEC7JVL1EccSA"
     },
     "DRWindow": {
       "version": "1.0.0.9",
