@@ -157,6 +157,15 @@
       ],
       "url": "https://app.gumroad.com/library"
     },
+    "OmenProfile": {
+      "version": "1.0.0.0",
+      "date": "2026-12-01",
+      "notes": [
+        "First release: a free volume profile beside price or in each session, with POC, value area, naked POCs and a readout at the cursor",
+        "After importing, while flat: reload every chart with an Omen tool (F5) or restart NinjaTrader"
+      ],
+      "url": "https://app.gumroad.com/library"
+    },
     "OmenLayers": {
       "version": "1.0.0.9",
       "date": "2026-11-27",
