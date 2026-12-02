@@ -54,11 +54,16 @@
       "sig": "H6JzXdL7t5z/tsjrY/QVV2y4XxNVOtQwhEd9Phnfw4kjSzkfN26w07AW00TCJjMz74erXbBTbAVrDROKUq9BF8I5vxFCG/uDrVhyZbc1BvtP4SwPLYYXoFvWjx7ENppEGlC3rwF2l3ctQZj3rGjZvyeN4bs0Y5LOKE9jh4yuLfRtpj3Xw0I1rZ95U2pmynH3ApUV+ncyIHulnXoapbe+eg3J2aOm8a2PehuYVLaZS4Ua61cBtbZN46YiuzLVffnRsob1VBmQb4pdpT6tXhu9E/vP5HKbqAsOVSA5FZlamv2HjgZ6Tg8X1VTw6L042mGhEcc49xrbQT1nfn1ZtdDs0F4uwVkQnZLE7bGUZJvzNQNUynIY4FkQjBY/9tHWLqfwTW66znIyGElfEOUAK1t+hTblzt2bJhYcfkvJbh9VZpNx8UUKDJQkIPD2WNuOeLtZncj53YhxSOvsgfIzfailZ7o2IRAEpTFb50MuI4kW9VWWFPxUbumdAECgJ2oSe+ab"
     },
     "PositionSizer": {
-      "version": "1.0.2.7",
-      "date": "2026-11-29",
+      "version": "1.0.2.8",
+      "date": "2026-12-02",
       "notes": [
-        "Pick a plan lists only firms whose accounts trade on NinjaTrader: Topstep, Alpha Futures, Funded Futures Network and DayTraders.com are no longer offered there",
-        "The daily firm list keeps this current as firms add or drop NinjaTrader, with no new download",
+        "Copies stay in step with the master: they leave a piece when the master's stop or target fills, close cleanly when a stop is refused, and no longer end up reversed or show OUT OF SYNC while closing",
+        "Far fewer error windows in a fast market: a stop the price has already passed closes that piece at market on the master and the copies, and the trail waits 4 ticks off the price",
+        "Linked mini and micro: the trail and break-even work each contract from its own price; a stop you drag moves the other contract's stop to the same price",
+        "Lock-ons: an order follows one line only, stays on the Omen Trend cross level you picked, and lights up only the Omen VWAP lines on the chart (with Omen Core 1.0.0.6)",
+        "A limit entry placed past the price fills at market, with its stop and targets set from the fill",
+        "New: flags can hang from the chart's left edge, mirrored (SETUP > FLAGS > FLAGS ANCHORED), with FROM THE EDGE knobs for how far in they sit",
+        "Fixed: a popped-out Sync window at one width flickered between two layouts",
         "After importing, while flat: reload every chart with an Omen tool (F5) or restart NinjaTrader"
       ],
       "url": "https://app.gumroad.com/library",
@@ -69,10 +74,10 @@
       "fits": "OmenAccounts,TradingDash,OmenRack",
       "lic": "PositionSizer",
       "asm": "BcnzPositionSizer",
-      "dll": "https://github.com/omenindicators/omen-updates/releases/download/PositionSizer-1.0.2.7/BcnzPositionSizer_NT8_1.0.2.7.dll",
-      "sha256": "121bd3b32117ce9f42bc6003c61e422c7088425c20657efafd8e8bc597a624ce",
-      "size": "5833728",
-      "sig": "oQLE0HnTawR2BjyQs2Sz0UXZi3RrwKVHVeT8qyUzhA+lXAZnSWqwKyvSWbyBT44lIXHP2OGfQbAHAr1bMEKGnU1MXc4xqm3POk4d9jfFhwwN0+O10iHGpDbxHmvRbyHlE5TwAYKcNPMpZ4byPa3VtRn1Taif2LFCCVLJG0ll9sm1eJ82ot2bzra9gsxAcv15Z/+6WmJVcNyMrYs30xBqZXCdBgdKZupSkQhG5X+6kDEPHyzLViOPfa2y7MKmwkN/rxrRDclwu6wPq2J8BJGKlAT0U//ckTre19IBlxs1ylZPLLTI5Y9wuAMsCAX+34+wWc8HlJRh7+WccXCoKd4Yt2w32qVraZmmXNATiYhOdpuO2+1grNRq6ZdwVVr6UL3ZX76n+3yiLvGV0Xm/V30AU51Xz2xiK62kNKsWpr1QksEIz/hz2A8hrBkp3vIsh9ZBOKCldpJxADWCjfrwk3CzKoaWjrWg9FXie5eE4UwmUURP368PqQKQEC7JVL1EccSA"
+      "dll": "https://github.com/omenindicators/omen-updates/releases/download/PositionSizer-1.0.2.8/BcnzPositionSizer_NT8_1.0.2.8.dll",
+      "sha256": "128983c816fb012b17bd720b6e105d41cd8cfb3b2dd15c39e37fd4a790496182",
+      "size": "5853696",
+      "sig": "UetD6ZrAmwX8OmSXj6SDkUfWlPCnZnhlyZBtNThUC2IrqOBzhbwI5UqQIHonNyJlTdMtDQeyH0seg3SI5koC7qDlT+9gLoHkvj6rRTDn8pNjU+1XP9+TlU2/8jotp3ui21nWLn8DiJm95+OupFZSUBH7DyMfBnHQSGpVKnwnwSiWA0wHi8Rq2KGKTflvUPFimVgmbTKDjLhi4JWqK8wtjJSbf+1rxxk58J6kg2758UX/0ElPQzANaDpXWjg1ZhveeJj4jdT0qaeLQwSokLxuQY01syiRcxFf35AY5HdqTXt7eo/ylBAGTVQmZr7J0ap1a/omMDkM6RFZ4WULj5p3tjYpIw9BrBi67Ze5hPw4l/7xLm+5VjTrPIDxLMBgU6Weo5d3sldkjNcmpK4O8yQeif8ZlDAWOJ0PFcZnqE+yMNXZDFEx7gi/JkDflSBpOWTZ4yYzFzrjjqM3xpj1t2fK+nkkNNSzDqqjLbhfjLU62ARBWE/ta2M54L2zsD9lME2B"
     },
     "DRWindow": {
       "version": "1.0.0.9",
@@ -256,16 +261,12 @@
       "sig": "YTdE4tghdl4HV9P4ARucmjQA6gGo/s7yCLQ1xAt3PjqvVspvfmLaHuaLH1gfSSXaoENzvLwhNp2jU9nQz2PYkszfOpTuIqj625KHaGbH3lz8e66JxEnzOApeEOnqToASbxEURItVFj1Ey04pLOignR02pyw0labI+wxCTlEYtCgGcLtv49e1xRn/TuyouHjjr73PNQVxxiYsjs4Rwmhpe7VRwqHXO0fzKGMZF6RV6wNG0orsJrBcQW48M4Kyfzj4vy12IsFv3+GSAB8zZenQ2/jOK2P23egwyduh5G0moJGqdT71U/cRv4LZwOLxhLiKjx4cJAX1z4cUkrpKFEvxkyMEit+B6kWeWvNxgK8sLpMx/qaAbQeGPalAPzz80Hls9txEX9hzFqGC+TpZkQ+RPvxfvb/44M7fMzqzbNhbCFk/D3f/4f5WuAES7P578i7t+Un9cYiF7vs+X4Ah5MhYLJ70ftyTiPnMvjxQkAHlEcVpqKTPjwE8ETC2K9aIgPJ4"
     },
     "OmenCore": {
-      "version": "1.0.0.5",
-      "date": "2026-11-28",
+      "version": "1.0.0.6",
+      "date": "2026-12-02",
       "notes": [
-        "New add-ons, each on its own license with a 7-day free trial: Omen Volume, VWAP, CCI, ATR, Supertrend, Squeeze, EMA Stack, Ichimoku, Levels and Donchian",
-        "Every chart has its own Omen Core: in the chart's dash column, a window of its own or Omen Rack (CHART · WINDOW · RACK)",
-        "HIDE MARKS clears every Omen Core mark off the candles in one click; each tile's MARKS chip picks candles and mini chart, mini chart only, or off",
-        "Signal marks take your up and down colors everywhere, and the match glow is calmer",
-        "Your own templates: right-click one to Update, Rename or Delete it",
-        "Fixed: Alt+F4 on Omen Core sends its dashes back; HIDE PANES and HIDE MARKS can't get stuck on; readings and captions wrap instead of being cut off",
-        "This update installs by Import: download the new zip from your Gumroad library, then Control Center > Tools > Import > NinjaScript Add-On",
+        "With Tick Replay on, the history readings are right: each past bar is read when it closes, as live (Volume used to show only the bar's first trade)",
+        "Omen VWAP: with Omen Sync 1.0.2.8, a dragged order flag locks onto only the VWAP lines you can see; hidden lines stay available to strategies",
+        "Dash text is Segoe UI on the chart too, the same as in Omen Rack or its own window",
         "After importing, while flat: reload every chart with an Omen tool (F5) or restart NinjaTrader"
       ],
       "url": "https://app.gumroad.com/library",
@@ -275,7 +276,11 @@
       "pic": "https://omenindicators.github.io/omen-updates/pics/core-1.jpg",
       "fits": "OmenRack",
       "lic": "OmenCore",
-      "asm": "OmenCore"
+      "asm": "OmenCore",
+      "dll": "https://github.com/omenindicators/omen-updates/releases/download/OmenCore-1.0.0.6/OmenCore_NT8_1.0.0.6.dll",
+      "sha256": "b10ca1799c973ce9c4bca092d48a3b828df3422a2ed72177d6598ee162148da4",
+      "size": "7496192",
+      "sig": "BviBu3Fgs8g2pJ5P2iOfUON4Xv70zIq2JXtlnaUvPt4dyckUm+oJp62szA/Ga4uVGYMn4ylIENgKcY8eu9yqRCyUofCceclxggH9nQPkm+QqyGbjMc0jy4g3eYEe7ZmacXnGpGrBuTXIV7UWQUpmHgd/o/JtdXTPV8NWzGsslxNSuCkcRxCY/vMlBVRkVwsMVWmQWXTWg195Tc8LCwcj01EVqK99Yd4JeopVvQlignp5Nrl3aG30gk2naWbsqxYlaGy7eeUBFiBPvMlpSrK3KFed7bVPfyRp9qzgpWbykuBWFik1r09B1fW/t9bWcdNJ3mmsEoLroXqblaOFlSuT81rFkV/L3/qlGFOtTuAcxK9cyvP7p711RAm9IIkHt+mbOolrMYfyYrMkECXPOqVR8mw55M8v9E9Jxxi/omo7B07bBqZTTTQ7B9cxG9tKQjmi8HH6YtJEVL1Tn/HrEHulgsdscL6Mmpmn45ploJm6rR+RNbTldwrjYpA3bJnwcjsI"
     }
   }
 }
