@@ -54,16 +54,10 @@
       "sig": "H6JzXdL7t5z/tsjrY/QVV2y4XxNVOtQwhEd9Phnfw4kjSzkfN26w07AW00TCJjMz74erXbBTbAVrDROKUq9BF8I5vxFCG/uDrVhyZbc1BvtP4SwPLYYXoFvWjx7ENppEGlC3rwF2l3ctQZj3rGjZvyeN4bs0Y5LOKE9jh4yuLfRtpj3Xw0I1rZ95U2pmynH3ApUV+ncyIHulnXoapbe+eg3J2aOm8a2PehuYVLaZS4Ua61cBtbZN46YiuzLVffnRsob1VBmQb4pdpT6tXhu9E/vP5HKbqAsOVSA5FZlamv2HjgZ6Tg8X1VTw6L042mGhEcc49xrbQT1nfn1ZtdDs0F4uwVkQnZLE7bGUZJvzNQNUynIY4FkQjBY/9tHWLqfwTW66znIyGElfEOUAK1t+hTblzt2bJhYcfkvJbh9VZpNx8UUKDJQkIPD2WNuOeLtZncj53YhxSOvsgfIzfailZ7o2IRAEpTFb50MuI4kW9VWWFPxUbumdAECgJ2oSe+ab"
     },
     "PositionSizer": {
-      "version": "1.0.2.8",
+      "version": "1.0.2.9",
       "date": "2026-12-02",
       "notes": [
-        "Copies stay in step with the master: they leave a piece when the master's stop or target fills, close cleanly when a stop is refused, and no longer end up reversed or show OUT OF SYNC while closing",
-        "Far fewer error windows in a fast market: a stop the price has already passed closes that piece at market on the master and the copies, and the trail waits 4 ticks off the price",
-        "Linked mini and micro: the trail and break-even work each contract from its own price; a stop you drag moves the other contract's stop to the same price",
-        "Lock-ons: an order follows one line only, stays on the Omen Trend cross level you picked, and lights up only the Omen VWAP lines on the chart (with Omen Core 1.0.0.6)",
-        "A limit entry placed past the price fills at market, with its stop and targets set from the fill",
-        "New: flags can hang from the chart's left edge, mirrored (SETUP > FLAGS > FLAGS ANCHORED), with FROM THE EDGE knobs for how far in they sit",
-        "Fixed: a popped-out Sync window at one width flickered between two layouts",
+        "Trail: changing a trail setting mid-trade (or turning the trail off and back on) now counts from the price at that moment, not the trade's best price, so turning the trail down after a pullback no longer jumps your stop to the market",
         "After importing, while flat: reload every chart with an Omen tool (F5) or restart NinjaTrader"
       ],
       "url": "https://app.gumroad.com/library",
@@ -74,10 +68,10 @@
       "fits": "OmenAccounts,TradingDash,OmenRack",
       "lic": "PositionSizer",
       "asm": "BcnzPositionSizer",
-      "dll": "https://github.com/omenindicators/omen-updates/releases/download/PositionSizer-1.0.2.8/BcnzPositionSizer_NT8_1.0.2.8.dll",
-      "sha256": "128983c816fb012b17bd720b6e105d41cd8cfb3b2dd15c39e37fd4a790496182",
-      "size": "5853696",
-      "sig": "UetD6ZrAmwX8OmSXj6SDkUfWlPCnZnhlyZBtNThUC2IrqOBzhbwI5UqQIHonNyJlTdMtDQeyH0seg3SI5koC7qDlT+9gLoHkvj6rRTDn8pNjU+1XP9+TlU2/8jotp3ui21nWLn8DiJm95+OupFZSUBH7DyMfBnHQSGpVKnwnwSiWA0wHi8Rq2KGKTflvUPFimVgmbTKDjLhi4JWqK8wtjJSbf+1rxxk58J6kg2758UX/0ElPQzANaDpXWjg1ZhveeJj4jdT0qaeLQwSokLxuQY01syiRcxFf35AY5HdqTXt7eo/ylBAGTVQmZr7J0ap1a/omMDkM6RFZ4WULj5p3tjYpIw9BrBi67Ze5hPw4l/7xLm+5VjTrPIDxLMBgU6Weo5d3sldkjNcmpK4O8yQeif8ZlDAWOJ0PFcZnqE+yMNXZDFEx7gi/JkDflSBpOWTZ4yYzFzrjjqM3xpj1t2fK+nkkNNSzDqqjLbhfjLU62ARBWE/ta2M54L2zsD9lME2B"
+      "dll": "https://github.com/omenindicators/omen-updates/releases/download/PositionSizer-1.0.2.9/BcnzPositionSizer_NT8_1.0.2.9.dll",
+      "sha256": "73d9f91c90c7b9144cbe15bff02e3948f880a9f816b524646b059f9e8f5de30c",
+      "size": "5855232",
+      "sig": "gAANxHksRabhVQo9shJeXxVEjsV/+WjyPtVz9TEHr7x6PkqyrNEtd9nAV6f6QJEgHy8AVc+dEXl4cgIWs+VkbwMUKQ/sz/Z/BW/PueX5dB4utS6OGm867Ckun9RxXlfDxtzuVP1j0a/xkplG/sar7Hs3b9jMgJqGkL0o0CG3G5jF0bYx3aIJYfyhPP+t+Dq1idyO05pcgELadKEYFBCm9lauRUW2+UtR0fzzdlVNSJaV7mlSfy7iXY4Hphzo9ZcLBsmtEEdMQA+/j4mc/cXTUeOYR/yfjvM5Rus0JP0W7qY/9fzyEWRlylUu94hT0aijUQMDYqaZZrJ+EWYKJLKZjHOp1ucz9sm1VmNp3VRB4I/Ab6Ea7nJ7jcnp3D+QnGswNDD/RVoneCoHDXvFYeoiyIx+2JG52pJE20NJjwx5Xtt5qBoafmiqvvefb/xUNp2BRMqGXpaDsMLJBApxsV/XAVydloB1z7dbNtmahhi0+AFunmVhHMu2t5eG5PyqpgOw"
     },
     "DRWindow": {
       "version": "1.0.0.9",
