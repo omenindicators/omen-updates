@@ -1,0 +1,25 @@
+# Omen Rack's tool list (read by every Omen tool's Rack; racklist 2026-12-03).
+# One tool a line: class|NAME|one line|page on omenindicators.com/products/ (page empty = listed only where installed, never offered).
+# Add a new tool here at its release; the other tools need no new build. Order = the order in the Rack.
+
+OmenLayers|OMEN LAYERS|PD arrays on any timeframe, drawn as layers|layers
+OmenDraw|OMEN DRAW|The liquidity around price and the draw|draw
+BcnzDrawPalette|OMEN INK|56 drawing tools with templates|ink
+BcnzPositionSizer|OMEN SYNC|Contracts from your risk and stop|sync
+MtfCeDirection|OMEN TREND|Twelve timeframes, one direction score|trend
+BcnzCoreRsi|OMEN RSI|Omen Core: RSI with your own levels|core
+BcnzCoreMacd|OMEN MACD|Omen Core: MACD and its signal line|core
+BcnzCoreAdx|OMEN ADX|Omen Core: ADX trend strength|core
+BcnzCoreStoch|OMEN STOCH|Omen Core add-on: Stochastics, Fast to Full|core
+BcnzCoreVolume|OMEN VOLUME|Omen Core add-on: volume against typical|volume
+BcnzCoreVwap|OMEN VWAP|Omen Core add-on: VWAP with SD bands|vwap
+BcnzCoreCci|OMEN CCI|Omen Core add-on: CCI with zone colors|cci
+BcnzCoreAtr|OMEN ATR|Omen Core add-on: ATR in points, ticks and $|atr
+BcnzCoreSupertrend|OMEN SUPERTREND|Omen Core add-on: Supertrend line and side|supertrend
+BcnzCoreSqueeze|OMEN SQUEEZE|Omen Core add-on: volatility squeeze and momentum|squeeze
+BcnzCoreEma|OMEN EMA STACK|Omen Core add-on: up to five EMAs read as a stack|ema-stack
+BcnzCoreIchimoku|OMEN ICHIMOKU|Omen Core add-on: Ichimoku cloud and score|ichimoku
+BcnzCoreDonchian|OMEN DONCHIAN|Omen Core add-on: Donchian channel read in words|donchian
+BcnzCoreLevels|OMEN LEVELS|Omen Core add-on: prior day, overnight, week and pivot levels|levels
+BcnzProfile|OMEN PROFILE|Free: volume profile beside price, POC and value area|profile
+BcnzOmenFlow|OMEN FLOW|Order flow: footprint, profiles, VWAP, the book|flow
