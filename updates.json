@@ -284,6 +284,26 @@
       "sha256": "b10ca1799c973ce9c4bca092d48a3b828df3422a2ed72177d6598ee162148da4",
       "size": "7496192",
       "sig": "BviBu3Fgs8g2pJ5P2iOfUON4Xv70zIq2JXtlnaUvPt4dyckUm+oJp62szA/Ga4uVGYMn4ylIENgKcY8eu9yqRCyUofCceclxggH9nQPkm+QqyGbjMc0jy4g3eYEe7ZmacXnGpGrBuTXIV7UWQUpmHgd/o/JtdXTPV8NWzGsslxNSuCkcRxCY/vMlBVRkVwsMVWmQWXTWg195Tc8LCwcj01EVqK99Yd4JeopVvQlignp5Nrl3aG30gk2naWbsqxYlaGy7eeUBFiBPvMlpSrK3KFed7bVPfyRp9qzgpWbykuBWFik1r09B1fW/t9bWcdNJ3mmsEoLroXqblaOFlSuT81rFkV/L3/qlGFOtTuAcxK9cyvP7p711RAm9IIkHt+mbOolrMYfyYrMkECXPOqVR8mw55M8v9E9Jxxi/omo7B07bBqZTTTQ7B9cxG9tKQjmi8HH6YtJEVL1Tn/HrEHulgsdscL6Mmpmn45ploJm6rR+RNbTldwrjYpA3bJnwcjsI"
+    },
+    "OmenFlow": {
+      "name": "Omen Flow",
+      "version": "1.0.0.0",
+      "date": "2026-12-03",
+      "url": "https://app.gumroad.com/library",
+      "notes": [
+        "New: Omen Flow, order flow for NinjaTrader 8: footprint, liquidity heatmap and live book, big trades, levels with live verdicts, a dash that reads the flow, and Omen Prism, any candle in 3D",
+        "Best setup: Tick Replay on. The heatmap, live book, book recorder and HIT / PULLED need Level 2 market depth",
+        "After importing, while flat: reload every chart with an Omen tool (F5) or restart NinjaTrader"
+      ],
+      "pitch": "Order flow: footprint, heatmap, big trades and Prism, any candle in 3D.",
+      "trial": "https://omenindicators.gumroad.com/l/wazhnh",
+      "fits": "PositionSizer,OmenRack",
+      "lic": "OmenFlow",
+      "asm": "OmenFlow",
+      "dll": "https://github.com/omenindicators/omen-updates/releases/download/OmenFlow-1.0.0.0/OmenFlow_NT8_1.0.0.0.dll",
+      "sha256": "cdb3c67c99a3df0b4016d7c55bb0cdb5bf518469f877aba214f3fc7281977fc4",
+      "size": "5751296",
+      "sig": "Zp35ZkWzRMxM2ktjwbf476cp56UA5SRl2/eiS6HgeOZd/tvXMx34jTL3P5rPuvjJK33u8SSBVnvXaFN3dSG4vDxwTE30E3ryN2hrpoykP03II5bbQWOXL+YK74iqDJJ1EESERZZMjOBM7uZ37kvIfbgCLX5iiLAJJC11t1EjyIPTA+nv9USxS/z8T+WSJNrnz/x7JmSIa3DBy+C1UIJLUxtWfycKTSMnWEI9MBjhowXBvpmWCjYlGxuDBfxZbuKSq9kCADPIeq6ukEGCV4IGThrjXPgOFW2KeV+9ingnmnIHaIm5nYE86nVrCV0gbataVxjkXz1oUyFnqYImFM3qzOmP4YLDZ9QDrIj8BIbxeOkrtYSIW2FArLEBeoRCpJJYaFd2DFZpP4Qi029tUthjtocJEnpb5qSk5n4FIw2UKppPAQmpjbSJCTIaff9FveFEO5mvWBISHM2usza28zbf2z84fodttBkEylWGILsjYu08BrKtSc84HPt9R+q7kgDJ"
     }
   }
 }
