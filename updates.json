@@ -1,12 +1,10 @@
 {
   "products": {
     "TradingDash": {
-      "version": "1.0.2.2",
-      "date": "2026-11-29",
+      "version": "1.0.2.3",
+      "date": "2026-12-06",
       "notes": [
-        "Firm plans stay current: prop firm rules now come from omenindicators.com, checked every day, with no new download",
-        "New firms in the plan list: Topstep, DayTraders.com, Earn2Trade and Purdia Capital",
-        "Your saved account rules are never changed for you: when a firm changes a plan, Account rules shows what changed, with UPDATE",
+        "Fixed: when NinjaTrader reported the same contract under two names (for example NQ 12-26 and NQ DEC26), trades could stay open forever and new days stopped showing. Both names now count as one contract",
         "After importing, while flat: reload every chart with an Omen tool (F5) or restart NinjaTrader"
       ],
       "url": "https://app.gumroad.com/library",
@@ -17,10 +15,10 @@
       "fits": "OmenAccounts,PositionSizer",
       "lic": "OmenDash",
       "asm": "BcnzTradingDash",
-      "dll": "https://github.com/omenindicators/omen-updates/releases/download/TradingDash-1.0.2.2/BcnzTradingDash_NT8_1.0.2.2.dll",
-      "sha256": "3065af1f701bccebdd2eca347687a8933d42ee77e2616f7d7d5545674967ccbb",
-      "size": "5224960",
-      "sig": "qzJIAyrHUMxzy+3shlVzfJy0+rcARVHAQwyS0WzvHiGhVqB+PQo1ezR0ieLPQDxPlWT1D97j/JRqSLHsP/MyDBQM7wRinlbPPdv2PfXdiZbsAXPJ/WSrTWQRF/Nw+Lf2R/1u3XGJfXfDnDvl7rjyiDvNHAZrE/guWmRLbLEsGc9WaqYB0Gb8QEZjS0eZ77g8EJLWDZbrvmr5w8ckp2pzgt8whwSNrWrNtB2JgGxitkxEVSrp9Rg3rseuOgtoMVLCkF91DpoFvFK/TTRZU80nHmCvycgnnHggkG4KAX0iV8xMs4+glP1+2oIKx5vePrlCPQE2rhaT+mVdciw+wn/Q9J+Te3dU0djyrmcfhXDy/utFb+Mr+VBt2R/c6b/1lkzwqNl0z4frHP7z9+1Yo8XkCKZahIOo6lOlJrjM3L7MwVFWYdhuT4UuiIbZcXitzcAXWgER9qsDtOoh83K6SSXsXSdRDNt5vpaIzhnVFJOb3yVeLFtgLCbK/G9M62bwE7en"
+      "dll": "https://github.com/omenindicators/omen-updates/releases/download/TradingDash-1.0.2.3/BcnzTradingDash_NT8_1.0.2.3.dll",
+      "sha256": "977e6c7918a883ff247094a3bb1ac2dc927acf3c7030b542ac105935dcc69e23",
+      "size": "5225472",
+      "sig": "Kbhho4Q13aaiGDXCKQAycqo7rkwFWzfrGwa2UG4EL5kNOTIuJhZYtsDf6j+7bZ8cFKuMyKZWJ1eaG9K/nZnqYdgohNZ6/NnaJXS2J3o66SbgKUES5B6bcAWR6c7px6htn1YDiCvDxkp9MVvYLEZG3YsuxTCpmdn/j9Y7CZttgIcIMCqe8QjC+gYEUC1zwXCIh2qfuZ/kkKrDJqBSCzkuCWPjPN0JUMpM8irjwTLVZTlsVQ8y1pj6xO7mYAzU9tG09LG77Vuvt7KcOOkh2/TAPGR8uX8iaU4/9jiRRdtLdtbiPe+PMlHP0CM0Y9pjEMTwdKuin+9Bw0JN00eyzGawZQY6p8tREzdTd2XdnendYnh/+g/mOH5nc6vcoNDBEFTvi2V6u35Rvhb36O8+Ipy7o++LvZN4NgEgSZdGFjik0D93ZScwA0h6vrXrCwGQOGjWZLgISozHkme2Hb+F1JUtLMy7C3LQexc6ZPYi6IkpoeITJHgjjo5PHUIwHFRa/GXh"
     },
     "FPO": {
       "version": "1.0.1.0",
@@ -31,13 +29,11 @@
       "url": "https://app.gumroad.com/library"
     },
     "OmenDraw": {
-      "version": "1.0.1.7",
-      "date": "2026-11-27",
+      "version": "1.0.1.8",
+      "date": "2026-12-06",
       "notes": [
-        "Right-click the template key for a small card: Save as new, or Update the template you're on",
-        "New skin: Crisp, a high-contrast near-black display (Customize > SKIN)",
-        "Dashboard readings and captions wrap to a second line instead of being cut off",
-        "Fixed: loading a template while a dashboard showed its error strip could crash NinjaTrader",
+        "Sharper dashboard text: the same font (Segoe UI) everywhere, on the chart, in Omen Rack and in its own window",
+        "Omen Rack's + TOOL list shows new Omen tools as soon as they're installed",
         "After importing, while flat: reload every chart with an Omen tool (F5) or restart NinjaTrader"
       ],
       "url": "https://app.gumroad.com/library",
@@ -48,16 +44,17 @@
       "fits": "OmenLayers,OmenMTFCE",
       "lic": "OmenDraw",
       "asm": "OmenDraw",
-      "dll": "https://github.com/omenindicators/omen-updates/releases/download/OmenDraw-1.0.1.7/OmenDraw_NT8_1.0.1.7.dll",
-      "sha256": "0bfb7d405b3fe6ae261967fa57a33a7bd932b83387de0502e4de2771bffd12a0",
-      "size": "5217792",
-      "sig": "H6JzXdL7t5z/tsjrY/QVV2y4XxNVOtQwhEd9Phnfw4kjSzkfN26w07AW00TCJjMz74erXbBTbAVrDROKUq9BF8I5vxFCG/uDrVhyZbc1BvtP4SwPLYYXoFvWjx7ENppEGlC3rwF2l3ctQZj3rGjZvyeN4bs0Y5LOKE9jh4yuLfRtpj3Xw0I1rZ95U2pmynH3ApUV+ncyIHulnXoapbe+eg3J2aOm8a2PehuYVLaZS4Ua61cBtbZN46YiuzLVffnRsob1VBmQb4pdpT6tXhu9E/vP5HKbqAsOVSA5FZlamv2HjgZ6Tg8X1VTw6L042mGhEcc49xrbQT1nfn1ZtdDs0F4uwVkQnZLE7bGUZJvzNQNUynIY4FkQjBY/9tHWLqfwTW66znIyGElfEOUAK1t+hTblzt2bJhYcfkvJbh9VZpNx8UUKDJQkIPD2WNuOeLtZncj53YhxSOvsgfIzfailZ7o2IRAEpTFb50MuI4kW9VWWFPxUbumdAECgJ2oSe+ab"
+      "dll": "https://github.com/omenindicators/omen-updates/releases/download/OmenDraw-1.0.1.8/OmenDraw_NT8_1.0.1.8.dll",
+      "sha256": "3f8bc9e7e738b12fcabc73c51a35966228b0990025b340ed9797be0ca5a94dd5",
+      "size": "5228032",
+      "sig": "iXLJnrUOV4iSYMQU8Al0m2+Dn4y68GC3+24jtZ0dhx6IaKKFSei4RZCWGKMdHH2arCACmSVqeh8SuqKJSWj/sbl0uOMV2k39bjxP0LT6OeAZuodYqBHRCq4Y4OAxhQOyFzD88/UK+AZycu5DaSc8lQBMyUQ7JOqyNCOoQdMhfsQfyfho4zUfYqDQ6xfYIdKK7mHnYmlmgTGgkD57HdbpHAcPiZBsTYCD7fyJsz/8AbghMnnG9HGdQdsnziBSSxEbnPaMXrpwyohzm0dPXpjvtVgCEZlVVxmp9+s2/JwZxaT124jesT/mDanOpwOH83/WFabtuduC8j/siwLYO5Xb4oSiA4TxKipYxCTy56EIKTBt76x/b0BJQm9nCqfy2Cc+EzFjkLxOGSaWDbYghkmVdDoPRs9GXe7B9XLG5B65YV+1AmXOydwJBPz5NPtyqgqVguyQmn3HgBDDLyF33PQudj16UxMOF8HcA0Kj9xFE2M5DiZ/238oFlicdiNdyXDoR"
     },
     "PositionSizer": {
-      "version": "1.0.2.9",
-      "date": "2026-12-02",
+      "version": "1.0.3.0",
+      "date": "2026-12-06",
       "notes": [
-        "Trail: changing a trail setting mid-trade (or turning the trail off and back on) now counts from the price at that moment, not the trade's best price, so turning the trail down after a pullback no longer jumps your stop to the market",
+        "Omen Rack's + TOOL list shows new Omen tools as soon as they're installed",
+        "Knob names that were cut off in the dashboard now fit",
         "After importing, while flat: reload every chart with an Omen tool (F5) or restart NinjaTrader"
       ],
       "url": "https://app.gumroad.com/library",
@@ -68,10 +65,10 @@
       "fits": "OmenAccounts,TradingDash,OmenRack",
       "lic": "PositionSizer",
       "asm": "BcnzPositionSizer",
-      "dll": "https://github.com/omenindicators/omen-updates/releases/download/PositionSizer-1.0.2.9/BcnzPositionSizer_NT8_1.0.2.9.dll",
-      "sha256": "73d9f91c90c7b9144cbe15bff02e3948f880a9f816b524646b059f9e8f5de30c",
-      "size": "5855232",
-      "sig": "gAANxHksRabhVQo9shJeXxVEjsV/+WjyPtVz9TEHr7x6PkqyrNEtd9nAV6f6QJEgHy8AVc+dEXl4cgIWs+VkbwMUKQ/sz/Z/BW/PueX5dB4utS6OGm867Ckun9RxXlfDxtzuVP1j0a/xkplG/sar7Hs3b9jMgJqGkL0o0CG3G5jF0bYx3aIJYfyhPP+t+Dq1idyO05pcgELadKEYFBCm9lauRUW2+UtR0fzzdlVNSJaV7mlSfy7iXY4Hphzo9ZcLBsmtEEdMQA+/j4mc/cXTUeOYR/yfjvM5Rus0JP0W7qY/9fzyEWRlylUu94hT0aijUQMDYqaZZrJ+EWYKJLKZjHOp1ucz9sm1VmNp3VRB4I/Ab6Ea7nJ7jcnp3D+QnGswNDD/RVoneCoHDXvFYeoiyIx+2JG52pJE20NJjwx5Xtt5qBoafmiqvvefb/xUNp2BRMqGXpaDsMLJBApxsV/XAVydloB1z7dbNtmahhi0+AFunmVhHMu2t5eG5PyqpgOw"
+      "dll": "https://github.com/omenindicators/omen-updates/releases/download/PositionSizer-1.0.3.0/BcnzPositionSizer_NT8_1.0.3.0.dll",
+      "sha256": "c30a489980f6f8f7fd0f9dc6e5de7eac07c3c2d94b733ccfa0ae6cb0d22cb2a1",
+      "size": "5864960",
+      "sig": "lg75ZEAmaDAj33Z4a7CYu+gnRjol081ufmKWNNRpd9sNk3S0rZESWuV1isa/XYMzUg5q71R4M2AIbVEWQknFv+kdJdfl++wy0VW8raucsMcIHeTDp9iRziRj6PpWR+eHxGvey1rGwE/Xdt4t9ncLxRsWn5heB41Wx4EqHtL0MZPzO/WHrP87i3rQaCRY6qiKW+uhzQcE+I1YBNwqrhGYyzY7KsaE+HHJjzjBcVrw1ZWtgsvRf+fDQfntNbh3eDTL8vjwUFY1OxZOwgtzFWVQSpBgmAKmBt77eFD1A6LB6N27Gt1ws3ilnnFEvo8SpG3zlWEkVBp8CUTlRWPleqCEfvhcB3O28n9cWalsAmsUDy5p1sxaJ//lZr9VCJGkZE6p0N75c2Sl5fsxtzu4mjetKijkIffFNEI2ssgIzS+qnhtY7c3vv4eFvGuuq6pEZKHBl8DnHR6+UsZoTKTlhxy0sNDlht8ODNCBY7cptGe6e/YRw700DQHqQ3Qfut6oh6y3"
     },
     "DRWindow": {
       "version": "1.0.0.9",
@@ -82,15 +79,13 @@
       "url": "https://app.gumroad.com/library"
     },
     "ReplayDownloader": {
-      "version": "1.0.0.7",
-      "date": "2026-11-28",
+      "version": "1.0.0.8",
+      "date": "2026-12-06",
       "notes": [
-        "Now called Omen Replay: Control Center → Tools → Omen Indicators → Replay",
-        "A new, simpler window in the Omen look, with every Omen skin",
-        "Update all: one click fetches every missing day on your contracts, and new front months are added for you",
-        "Click a contract to see its whole life as a calendar and pick days to download",
-        "Add contracts with Browse; the ✕ on a row takes one off",
-        "No more checking first: it looks at what is on your PC every time it opens",
+        "Your copy is safe when a day is fetched again: if the replay server sends a much smaller file than the one you have, yours is kept (Settings: \"Keep my copy if the new one is much smaller\")",
+        "Thin days: a day far smaller than the contract's usual full day (likely no order book) shows striped on the calendar and is counted in the list. Update all asks the server for it again once a day, up to 5 times",
+        "The Settings key now shows the same gear as the other Omen tools",
+        "New in Settings, \"Update all fetches\": Missing, + Thin (the default), or Every day again over the last 5 days, last 10 days or the whole contract",
         "After importing, while flat: reload every chart with an Omen tool (F5) or restart NinjaTrader"
       ],
       "url": "https://app.gumroad.com/library"
@@ -104,12 +99,10 @@
       "url": "https://app.gumroad.com/library"
     },
     "OmenInk": {
-      "version": "1.0.1.4",
-      "date": "2026-11-27",
+      "version": "1.0.1.5",
+      "date": "2026-12-06",
       "notes": [
-        "New skin: Crisp, a high-contrast near-black display (Customize > SKIN)",
-        "Dashboard readings and captions wrap to a second line instead of being cut off",
-        "Fixed: loading a template while a dashboard showed its error strip could crash NinjaTrader",
+        "The volume box can color its rows by Glow: each row lit by its volume, quiet rows dim and the busiest near white, in Ember, Ice, Aurora, Lava, Mono or your own colors (COLOR BY > GLOW)",
         "After importing, while flat: reload every chart with an Omen tool (F5) or restart NinjaTrader"
       ],
       "url": "https://app.gumroad.com/library",
@@ -120,16 +113,17 @@
       "fits": "OmenLayers,OmenDraw",
       "lic": "OmenInk",
       "asm": "OmenInk",
-      "dll": "https://github.com/omenindicators/omen-updates/releases/download/OmenInk-1.0.1.4/OmenInk_NT8_1.0.1.4.dll",
-      "sha256": "31924ad00e2b74dfc972230b7212a39a565c7a7bb4da7f4803dc4d131efc4148",
-      "size": "5898752",
-      "sig": "ev4A2ruVRaX7APbmWGNH1y8r8JcIMSNnKcoHQPhru5G4HwgVDnxea/oK3pveIWjQsU7Pv5WZ/QuI9UajsOAFyhcnf8ZWpEi/zv4g45MzH8ckC7JsNJoEjVj1oWQmLuhxe+fmUV3CLm6rmuh+B7wmxXX+mokHsZEL1cn7wOx+3WFuw9E0u1Tads9Le7N/IE9sCZKcFFSPnNncTjUFWC2xAUbF313m7KprFrBdlLLopB558UWdt2v4YK3omz9hXUv9iUL4lZMiLjj4N/30g/VcsOWObW8W3cqwmJoZBeIfVMINPVKAhy3mAyxqE6d2hgQu1rBvl97FuzFsXlTKr0gmIIPlihd+Q0OUdrhVoaTArCt4ezJklyA3N1VSSonPhpO5IrboGA8d54YyjNdAkOijesaz3vmUrCnb7gz55TQzfgcd1qQK4Sm+XCJl8KbXM6XoMstwuz916rRBHMQPorvPTtjYEyp3QlJmUvz7NU4VLMlGbK2d4MOVoXJX7sIFlExi"
+      "dll": "https://github.com/omenindicators/omen-updates/releases/download/OmenInk-1.0.1.5/OmenInk_NT8_1.0.1.5.dll",
+      "sha256": "338922d09cd0ee586a20285e0e60416be482bf20297b81e0861149197fbad0aa",
+      "size": "5916160",
+      "sig": "CJUcCcEQDtIEKVX9P/3N2ExrLnKKstcs0p5EbEcD3/48oALFHy1RwbZ0WHljMQPsTQHCSVgE3SWBOXA5OSVsVe4ZZh8KBSoxGokWUmt2bRWFyXHXsznT+ADK7CSYR6F7ZmYJwwruKiu+jebXwlXeqhB4QqaRYi4Be5TWQzauhOiy1Ph0aU5NKNDRrMDSFbpbzxVRzzNjBDbHHPmduAbh305MLrvsSd7WV1+LdWuZ7cqCduZFaHVTsQLakIMXmV2lip6pxwV7f0HGn1WRlaRVUliVtWozscaWFDBMMEat5Y70fhgDynDLdVQ+KoPV4foQ28vkHFwYLMFOOLTSczOm3IfJ4oR6wWMQ3h04hbiudDEf0ruOXFbFf5ct1RpF0E/mwdPmlaYdLK+15lNv5pUWunSToRXiYXuSeahMbxM+V+QLG2Q2tyeFD2XCN10HnQt4lLF+pqkrvZ5TwXufDb0D02CVU1r1Yc7WD/xivBhSr8LNCCvERBBl6u958rjb54AR"
     },
     "OmenSwitch": {
-      "version": "1.0.0.9",
-      "date": "2026-11-27",
+      "version": "1.0.1.0",
+      "date": "2026-12-06",
       "notes": [
-        "Maintenance update: shared code kept in step with the other Omen tools",
+        "Sharper dashboard text: the same font (Segoe UI) everywhere, on the chart, in Omen Rack and in its own window",
+        "Omen Rack's + TOOL list shows new Omen tools as soon as they're installed",
         "After importing, while flat: reload every chart with an Omen tool (F5) or restart NinjaTrader"
       ],
       "url": "https://app.gumroad.com/library",
@@ -140,27 +134,31 @@
       "fits": "OmenRack,OmenInk",
       "lic": "OmenSwitch",
       "asm": "OmenSwitch",
-      "dll": "https://github.com/omenindicators/omen-updates/releases/download/OmenSwitch-1.0.0.9/OmenSwitch_NT8_1.0.0.9.dll",
-      "sha256": "6c992f183f75035265144793523d08b4be94f92c7ddab0415a6d2ed4d80164db",
-      "size": "5311488",
-      "sig": "BQO1BOqRwTQsmpsLTeh2ijYXIXlWwue3pubQ70KOEnMcNO/xl0No5h67JLAcQuSjSeRprnE7Et3TxvRd3SClcskyPV0lKR8RLboqKR4PGMosngh1n6qiIxcIBCG6hrk77uvtRSYcSuJfEL9SQ2pdB3S+ZSLV5agLcwWdssULbdr9EAMNBOF2mCfsSGJuspnrr0idrB+LzpH8G+om/ZtrD/LiIF8eJt/oOGV+OzUrPqw34aGyQ/F6NexWeP3hTkdL4x088N/VHR0In5TzheOcuO55gjDosNK8XaGNDGWOlSSBFRQZyyDZ5Q0C/X9Xqt8OwcgT5HA+jAZ7Mjibxs9e1nMl2uPQOXunxhyUmYscpOeAEWCEjThvUEWeEFLz5PuIjVZIiG1/4MUgSD88TqveNj6ba28UGMqyO+/SfXSa1elucbVdJKOtB3YCf7UpMx/OkHx/H0WToCvoKnoTe7GL6LFfAG1zBAmDDmzMGZN2ntdSn3X2aI0zog64Q33IeHV0"
+      "dll": "https://github.com/omenindicators/omen-updates/releases/download/OmenSwitch-1.0.1.0/OmenSwitch_NT8_1.0.1.0.dll",
+      "sha256": "67a993a6f638fd12505e539698f694a9caff7a8955db7d6e686000adc5435109",
+      "size": "5321728",
+      "sig": "Vi+xANnNgT1+mVa5lcNDPsBsNn0Kpe4xWP97JNJvR0xfj8S0TMww9yIMOdhUh9bZ9hDqMoUygbVrsQpzSEn+AzqZKinF/ToTCX74/WAt1gUECrWLkEklZZdJDD6SNdLgKejJ0XzmET1mH2RhyhgHN98EpUTxntY1ShBup3mu8Ec9aY9nHVmp75VpH+U3fVet3msnie3H0RUrzc1/NK6QQNFODUHRclqdOVJrtMDhSwkX//fyp7EEe5VogiWdDCbpnD2rTY7blJgfWLEBwjsNsHyRmtN0TtCIpTysLx2ee/LtWUi5r5I7ulFTqFoNzRWfjatx5WidnbCLfrtqR8FpQeL0os5gvsD6qhtUCyxQ8ti0p64ejt7MIW14XJ+up7dy4aeBrhoR+XMGe9p2leazEj2bNQLSlm5vWwjVGOqWYX36RVQdOn+drUKRFTO126b2B2BOnzWMtCDfMq2zSDXBmVjoZtvLqKrFeeLQUmJEzQOyLWa809+ZO85/4ZoDo+Uv"
     },
     "OmenSwitchLite": {
-      "version": "1.0.0.3",
-      "date": "2026-11-22",
+      "version": "1.0.0.4",
+      "date": "2026-12-06",
       "notes": [
-        "The theme key opens an Omen card with the themes as pictures",
-        "Labels show the new names, OmenSync and OmenTrend",
-        "Control Center: every Omen tool now sits under one Omen Indicators line",
+        "Sharper dashboard text: the same font (Segoe UI) everywhere, on the chart, in Omen Rack and in its own window",
         "After importing, while flat: reload every chart with an Omen tool (F5) or restart NinjaTrader"
       ],
       "url": "https://app.gumroad.com/library"
     },
     "OmenProfile": {
-      "version": "1.0.0.0",
-      "date": "2026-12-01",
+      "version": "1.0.0.1",
+      "date": "2026-12-06",
       "notes": [
-        "First release: a free volume profile beside price or in each session, with POC, value area, naked POCs and a readout at the cursor",
+        "Exact volume now always counts every trade at its own price. A chart that had Omen Profile set to update on price change booked trades at an unchanged price one tick off",
+        "Fixed: with another Omen tool that makes room on the right (Omen Flow), reloading the chart could leave a huge empty right margin, a different size each time. Each tool now adds and removes only its own width",
+        "A fixed range that starts before the chart's loaded days now shows a note to load more days instead of a partial profile",
+        "New: pick the side for the BESIDE profile, LEFT or RIGHT (TUNE > PROFILE > WHERE, or the SHOW board). On the left it sits at the chart's left edge, over the oldest candles on screen",
+        "Fixed: with Omen Flow on the chart, Omen Profile beside price drew over Flow's profile rail, and the right margin kept changing size on its own. Profile now sits just left of Flow's rail, and the margin is always your own plus the room the two tools need",
+        "New: HEAT colors use the same gradients as Omen Flow's Glow heatmap: Ember, Ice, Aurora, Lava, Mono, or your own two colors, with the busiest rows running to white (TUNE > STYLE > HEAT COLORS)",
+        "The profile's rows are more solid by default (opacity 85%, was 55%). Charts already set up keep their own setting; turn OPACITY up in TUNE > PROFILE",
         "After importing, while flat: reload every chart with an Omen tool (F5) or restart NinjaTrader"
       ],
       "url": "https://app.gumroad.com/library"
@@ -175,12 +173,12 @@
       "url": "https://app.gumroad.com/library"
     },
     "OmenLayers": {
-      "version": "1.0.0.9",
-      "date": "2026-11-27",
+      "version": "1.0.1.0",
+      "date": "2026-12-06",
       "notes": [
-        "New skin: Crisp, a high-contrast near-black display (Customize > SKIN)",
-        "Dashboard readings and captions wrap to a second line instead of being cut off",
-        "Fixed: loading a template while a dashboard showed its error strip could crash NinjaTrader",
+        "Sharper dashboard text: the same font (Segoe UI) everywhere, on the chart, in Omen Rack and in its own window",
+        "Omen Rack's + TOOL list shows new Omen tools as soon as they're installed",
+        "Knob names that were cut off in the dashboard now fit",
         "After importing, while flat: reload every chart with an Omen tool (F5) or restart NinjaTrader"
       ],
       "url": "https://app.gumroad.com/library",
@@ -191,22 +189,21 @@
       "fits": "OmenDraw,OmenMTFCE,OmenInk",
       "lic": "OmenLayers",
       "asm": "OmenLayers",
-      "dll": "https://github.com/omenindicators/omen-updates/releases/download/OmenLayers-1.0.0.9/OmenLayers_NT8_1.0.0.9.dll",
-      "sha256": "17b2abea9a12a3442eadd98918527fca789071e507c235f2739f081aa0fa96f3",
-      "size": "5457920",
-      "sig": "epcKCLaEQIAU8pJv+/bqa1PdwUELRFRbm+kLPHPwK6fNRZ18yxkIYEWSp/TG8w/kzSQrZVKL/cild87rtJJGNVpI2VOY2efjQOnQauJJdiIxEUn7gvU+ZBxW4acstLeG+DAYdZurfT1ICHnDWN3OXdFGLg29kIO+hlzi0yvbEVIPP6CcrSbWoYj3J6cJcboKm+L4jrj2X++jBzrZyx7+/QXqPROx6YI4QyZI3zZ/3ZkZhBuknjXWydRQKzOYnY/JTVfPUifzNjnI2htQCLbwJPnU6Zyi7JU5tKRTp/qageAkA1rmyc3OqlKM131cxqy9MQMhZWWGxaA9zpP0VlZzLpwFjxoynv2B/Y/wCQWa3eCmrodgsiqz4DCGFapf5zZq4bgdu4QXD/fzfHWYnOkJgG3L5X78gjqf5bfSi2Ny+CgQrUUhY5aceXUUxUl1m9eg8RLYGANcNL0XcZxdGj37UFfr5Guu4ptYvW1w5YiaihzofEAlYFziZ4hkUAb+XbLY"
+      "dll": "https://github.com/omenindicators/omen-updates/releases/download/OmenLayers-1.0.1.0/OmenLayers_NT8_1.0.1.0.dll",
+      "sha256": "c115e6d11685da5a24b856227791ae267655e7c7626eb624c29f96153d6e9472",
+      "size": "5468160",
+      "sig": "TGZKr3D3CsGwPFdWXEj4samtClXBBSqQReuNFowDy7CPCLNPUZHEOu0CjRoHqH9IwlAvwv6m+MrWQ3NuUI1fCNMUfQhOP1a4MJQIby6PGmKU8zys/4D8ODLN7KJwrqkp8Qqy+OueTR6bxe/P2LLm90+m8BfEeSyyVsFR6YVhdX61eM0aRX0YeZANIgZHfEEStfiPjcyCO2nZOcMAVJ2NagsSkG9Wsn29MHQ+Kry9uriHpYq2lGdFReBmGEHXBKeomkN0fU28+SgMOcX8V+ys9qMkgRQXCoYe9EZks2fhoG3qKF5r4aSQJbFvRbacPPsNaP+YnvMzepNnJHA6odtzwNBclzDdUVABK5SHAE8zfN6H3QIk2ysP74kzvVqRqV8itgim5A4Sc3A5h9eMrji/Bl1sdc7sQ+e2uuCiaIwgFVZ6DAFYipgq75AfArK7uT6f6nRzElwSYo2OqAa3tSwi8K81uA4uaaOu4/cgffxJIOZmgtnEpwyXh95chbasW9vI"
     },
     "OmenMTFCE": {
-      "version": "1.0.1.0",
-      "date": "2026-11-27",
+      "version": "1.0.1.1",
+      "date": "2026-12-06",
       "notes": [
-        "New look for flip signals: a triangle with an UP / DN chip, dots while a flip is forming, and a BREAK line while it waits for its break",
-        "SIGNAL EFFECTS: pick effects for new flips and crosses from picture tiles (hover to preview); all off until you turn them on",
-        "SIGNAL COLORS on the dashboard: up and down colors for flips, watches and crosses",
-        "Templates now keep your 12 timeframes and WATCH / CONFIRM",
-        "Right-click the template key for a small card: Save as new, or Update the template you're on",
-        "New skin: Crisp, a high-contrast near-black display (Customize > SKIN)",
-        "Fixed: loading a template while a dashboard showed its error strip could crash NinjaTrader",
+        "Glow colors: pick EMBER, ICE, AURORA, LAVA, MONO or CUSTOM under SETTINGS > ON CHART > COLORS (the same sets as Omen Flow). CUSTOM takes three colors (DEEP, DOWN, UP) and builds a smooth gradient from them. OMEN keeps the usual look",
+        "The chart pane's timeframe strip can glow like a heatmap: TWO GLOWS (each side brightens with the vote's strength) or ONE GLOW (the whole score on the set's gradient), on the chart pane and in the dashboard's display, and the score line can glow too",
+        "The chart pane's height is now a knob on the dashboard (SETTINGS > ON CHART > CHART PANE), not only in Properties",
+        "Sharper dashboard text: the same font (Segoe UI) everywhere, on the chart, in Omen Rack and in its own window",
+        "Omen Rack's + TOOL list shows new Omen tools as soon as they're installed",
+        "Knob names that were cut off in the dashboard now fit",
         "After importing, while flat: reload every chart with an Omen tool (F5) or restart NinjaTrader"
       ],
       "url": "https://app.gumroad.com/library",
@@ -217,16 +214,16 @@
       "fits": "OmenLayers,OmenDraw,OmenRack",
       "lic": "MtfCe",
       "asm": "OmenMTFCE",
-      "dll": "https://github.com/omenindicators/omen-updates/releases/download/OmenMTFCE-1.0.1.0/OmenMTFCE_NT8_1.0.1.0.dll",
-      "sha256": "2d5d6a63636f66eda6727d743e03a0d9234a3fcd4624b6b1a1bdec50c3be127f",
-      "size": "5315072",
-      "sig": "Ycsu0uQQh96j4FfC2ZIN/+YhrRlAZAuZ7o+iotxW4jENq892ylT5I12Qbk8jSKm80OtG6SYXEMBA+8LVEnvsSqDO/WafaJcE0dAV4oi/2dpwysJDDKGuK/3K2cf9aOuU8nC/nB+vCtsMlgGH5XIjS3CN8NU93sFIWqNDLu7aoeXOONV53zXfshMRJ8pC7osRuta3KNFT7HbIbcPxp6q7yi5PouCwkTGArZFA3o8QYuExFgV05U4OIA3PxYyQire3d8vebP4w0qsT82xLQFHE3vo1yaB5WAFxINXDyzeveraDKfpqMUfHVqVZ238xfxQ3hgzP1D5MYdIiSaJr7dgjcCbGCodHXGyWMt2RrVgxL/TFuSVs4BRYIswe5A1RziiOnwWHHtwzlPf6YmK2wkIooD9QiNl8O9NfsgnkSEk6ZJdq9ORGCwz3QIHedpsWgx1h5Nr3X0sj0JSJ73tO8QToLCVQiYuu1qy2KFK5IsoMBVbp1ESQDXmjnAYkUAe53i6M"
+      "dll": "https://github.com/omenindicators/omen-updates/releases/download/OmenMTFCE-1.0.1.1/OmenMTFCE_NT8_1.0.1.1.dll",
+      "sha256": "c163edbb5bc7cf40858b0a75cf9371761ea3f9521355a77f95bd45504ca6d518",
+      "size": "5341696",
+      "sig": "BNdmknWGQXlLhZvYpcfEUU+zRchmGEy5VO35lEoGkYQoeL0RHSO2Gml8/skIt5V22HZsqjcYxRvOUR+XH2aiSGIT+HcOkhA/eTHb/0uzEIz/uLmzDJz6qiE+mrT7/uZUBuJa0021hN81RrPdRdZZEqezW0CUAt/5TIZNQ6sCBdcmjFQiLbexqyfTXJVl6hLhrndP1ccEESLGaPVTQUGHSnqkXQEWxg/WY/81uis6OLZCU15dtn6Yh1jag/FqvgA4y9fHa/V8QAK5DV6MXoCthtR9o4IjqJonXMG2pnR5i/pQ4KGl/jhqPbSFt5gKxM/nnMv61HtSy2+klPvzq0qI4pBv1SnoLT88E0uELiV32RbqHPIbaZ4JPB3sz4uOejhcbjVnq/L4Pl17ClNH/fxIixuex6hhkFuimYaLwTuo19rf6WtIWm8cJbh1I7Gfxqs/Z5N86i82DdhU6LjhgG+ERhQhmKaXeehjDNagW3z0KFLySMDf2cptU48zh9r/SXNe"
     },
     "OmenRack": {
-      "version": "1.0.0.6",
-      "date": "2026-11-27",
+      "version": "1.0.0.7",
+      "date": "2026-12-06",
       "notes": [
-        "+ TOOL now includes Omen Stoch",
+        "New Omen tools show up in the + TOOL list as soon as they are installed, with no Rack update needed",
         "After importing, while flat: reload every chart with an Omen tool (F5) or restart NinjaTrader"
       ],
       "url": "https://app.gumroad.com/library",
@@ -237,17 +234,17 @@
       "fits": "PositionSizer,OmenMTFCE,OmenSwitch",
       "lic": "OmenRack",
       "asm": "OmenRack",
-      "dll": "https://github.com/omenindicators/omen-updates/releases/download/OmenRack-1.0.0.6/OmenRack_NT8_1.0.0.6.dll",
-      "sha256": "8ba888131f5fbb734487fd94a47f5e6a65530520a868c7461d6cab1a7eb3a0a3",
-      "size": "5071872",
-      "sig": "OmD8p9xRR4WbgdyZ5fhPZmorGPtDAIM0rFvcmCJbU0j57/nOzEp0DOtkFJK1l+mTK5x8G2W1iuq0HCyjQqXZnuSFQpw5EjHacfOv3sfjaL4BANqTIOd1/3XrHI6ndtsbqf7Z1a5fhpv+hMG8wjZeCER/DjKy7hBrtf/nvqTTIoOh1QOuoXYfp4I7RuGMMLgtuP2kojxhm7R9ekSf5HeQ7NGl3j6Cz2Dk0Qg0wD/gHIFLErMXPpFUvm39/1skRL12BbYl7bsS4B7Gt8xiQiKzsY6w6jJHoUCrIdOWfvfW6NojIOqoFoLx5QYWqU+CAmmZk81zpEImUy8bcDPMQGWuyVfsPqsGIyqoA/ah/h5D0QvPzi9s+pv3wlSSk83TQNcxBVjY2ZUZuGdMD6VYr8Kbg1qXXYTCbjj259Ww1QkrnvoyM3cfftkkzleoV9flwGg025vsSv7aO/zvYueZVqVBwI3yfChGmD1l+A32vS9OjHThBrTCnxBuwaLPDspImDhM"
+      "dll": "https://github.com/omenindicators/omen-updates/releases/download/OmenRack-1.0.0.7/OmenRack_NT8_1.0.0.7.dll",
+      "sha256": "7a26359c45bf191fc9fe4216c82956713086ed9e0a11adca770544f9cf4195b5",
+      "size": "5082112",
+      "sig": "Tcp8AyyttbingDH9RctnYEzfTAOn4yypSVdnYJ3dm8gaUfqv3bpYz/9RU+Bx3KO6G+s0t1jH6pL1uTuqwO33QjzbQrSTkMYhykW2IcdDZW8dDfLHvZB9dGO0A4jtAP+Hc0RNHhHLH4rEanFVVYNgjWbU/+3V2T6ZXI7LQYqq9RRHUQ225DHYx5U8QBSfIY6/sgFu6rYoDMIQRx7Uus+0KNO8kzeObWHJkL28rKMor+PJVBaWGyoHJeLFAl67WKIVbRnavfQlQlKwS+Zfi6vsSmX2WujWhinYK9zhq9eNHz+i85sHfdFmgysWS+VEJzYcmYWy6XypG+spY++oseQEvyzv5NfUg5YKJruebCYomti/Abr9lXnR0xO3EMEnH6PGrBMf//Ivbkxk7iKF+/fo1Fp3t+abM2jGRanZxhQ1hgwERhAjJ7N4+hKFjvj2vn/TG6TpPydf8OD5J0wIhurRY+qNIIczzCSUymRzvslHG/zJdV8dqzOzNzWSxBHTZtiE"
     },
     "OmenAccounts": {
-      "version": "1.0.0.7",
-      "date": "2026-11-27",
+      "version": "1.0.0.8",
+      "date": "2026-12-06",
       "notes": [
-        "New skin: Crisp, a high-contrast near-black display (Customize > SKIN)",
-        "Section outlines no longer show over the board's header when you scroll",
+        "Sharper dashboard text: the same font (Segoe UI) everywhere, on the chart, in Omen Rack and in its own window",
+        "Omen Rack's + TOOL list shows new Omen tools as soon as they're installed",
         "After importing, while flat: reload every chart with an Omen tool (F5) or restart NinjaTrader"
       ],
       "url": "https://app.gumroad.com/library",
@@ -258,18 +255,17 @@
       "fits": "PositionSizer,TradingDash",
       "lic": "OmenAccounts",
       "asm": "OmenAccounts",
-      "dll": "https://github.com/omenindicators/omen-updates/releases/download/OmenAccounts-1.0.0.7/OmenAccounts_NT8_1.0.0.7.dll",
-      "sha256": "d49597fce6d1ff35cd04684f8b7d74188f1359aef7923e23f609ad70e4a800aa",
-      "size": "5239808",
-      "sig": "YTdE4tghdl4HV9P4ARucmjQA6gGo/s7yCLQ1xAt3PjqvVspvfmLaHuaLH1gfSSXaoENzvLwhNp2jU9nQz2PYkszfOpTuIqj625KHaGbH3lz8e66JxEnzOApeEOnqToASbxEURItVFj1Ey04pLOignR02pyw0labI+wxCTlEYtCgGcLtv49e1xRn/TuyouHjjr73PNQVxxiYsjs4Rwmhpe7VRwqHXO0fzKGMZF6RV6wNG0orsJrBcQW48M4Kyfzj4vy12IsFv3+GSAB8zZenQ2/jOK2P23egwyduh5G0moJGqdT71U/cRv4LZwOLxhLiKjx4cJAX1z4cUkrpKFEvxkyMEit+B6kWeWvNxgK8sLpMx/qaAbQeGPalAPzz80Hls9txEX9hzFqGC+TpZkQ+RPvxfvb/44M7fMzqzbNhbCFk/D3f/4f5WuAES7P578i7t+Un9cYiF7vs+X4Ah5MhYLJ70ftyTiPnMvjxQkAHlEcVpqKTPjwE8ETC2K9aIgPJ4"
+      "dll": "https://github.com/omenindicators/omen-updates/releases/download/OmenAccounts-1.0.0.8/OmenAccounts_NT8_1.0.0.8.dll",
+      "sha256": "68a360605b14b31b5d931536b737aa6e6647361fefd3b6553ec9ca21efcb3d9d",
+      "size": "5250048",
+      "sig": "bfTlG3B+aDLtbPtjP8AiuAPGudD5srywSKYhIiptw/eRMO3iPJp1sVMXQRdbNopoCctNRJyqm9fJRue53ZqyVVIPdjxXD3vkGm2I1ggo2bC+gdhne5sa58xTiu9l2jnQ3x8ryoofTxHjS5xMN3Bia54K6fYR1Fn2zj0qESIdAREcvW0bLa+vFk0uzabFhX8+nyVyEA18gu/+eDhsBUTtgMNtzpFJtlcXg7CbWc9osmIV4VBUPfcZgbonvxmpgFDuxaAg+4xgBjVR8KBG0kMpOADrMhghM7t0fabiVkPP1NrprBLGaq6KyhMVu3RlQEEwq+pUUSi17E2Co7Yx5Dn4blCVUxL9n/duBk04cfwZQBJ4Vv9Ek/CEwQbvSiJS6h9a2xT+FphsepHT9CAXRWLwmQYzVq1PfjjyOgCMSWAmXXIAMX+6d3fXb6KmfmwukTiectvswwQI24jIc4haJ0QpMv3W9tF3T0BSwalqWraCKBBRyKQsL+L8wL4F8k/n9oPp"
     },
     "OmenCore": {
-      "version": "1.0.0.6",
-      "date": "2026-12-02",
+      "version": "1.0.0.7",
+      "date": "2026-12-06",
       "notes": [
-        "With Tick Replay on, the history readings are right: each past bar is read when it closes, as live (Volume used to show only the bar's first trade)",
-        "Omen VWAP: with Omen Sync 1.0.2.8, a dragged order flag locks onto only the VWAP lines you can see; hidden lines stay available to strategies",
-        "Dash text is Segoe UI on the chart too, the same as in Omen Rack or its own window",
+        "Omen Rack's + TOOL list shows new Omen tools as soon as they're installed",
+        "Knob names that were cut off in the dashboard now fit",
         "After importing, while flat: reload every chart with an Omen tool (F5) or restart NinjaTrader"
       ],
       "url": "https://app.gumroad.com/library",
@@ -280,19 +276,29 @@
       "fits": "OmenRack",
       "lic": "OmenCore",
       "asm": "OmenCore",
-      "dll": "https://github.com/omenindicators/omen-updates/releases/download/OmenCore-1.0.0.6/OmenCore_NT8_1.0.0.6.dll",
-      "sha256": "b10ca1799c973ce9c4bca092d48a3b828df3422a2ed72177d6598ee162148da4",
-      "size": "7496192",
-      "sig": "BviBu3Fgs8g2pJ5P2iOfUON4Xv70zIq2JXtlnaUvPt4dyckUm+oJp62szA/Ga4uVGYMn4ylIENgKcY8eu9yqRCyUofCceclxggH9nQPkm+QqyGbjMc0jy4g3eYEe7ZmacXnGpGrBuTXIV7UWQUpmHgd/o/JtdXTPV8NWzGsslxNSuCkcRxCY/vMlBVRkVwsMVWmQWXTWg195Tc8LCwcj01EVqK99Yd4JeopVvQlignp5Nrl3aG30gk2naWbsqxYlaGy7eeUBFiBPvMlpSrK3KFed7bVPfyRp9qzgpWbykuBWFik1r09B1fW/t9bWcdNJ3mmsEoLroXqblaOFlSuT81rFkV/L3/qlGFOtTuAcxK9cyvP7p711RAm9IIkHt+mbOolrMYfyYrMkECXPOqVR8mw55M8v9E9Jxxi/omo7B07bBqZTTTQ7B9cxG9tKQjmi8HH6YtJEVL1Tn/HrEHulgsdscL6Mmpmn45ploJm6rR+RNbTldwrjYpA3bJnwcjsI"
+      "dll": "https://github.com/omenindicators/omen-updates/releases/download/OmenCore-1.0.0.7/OmenCore_NT8_1.0.0.7.dll",
+      "sha256": "e3d451838d8119a19e4e32e9bdda91092e2fae4c7c9526335ea478f4c07c1afd",
+      "size": "7505920",
+      "sig": "aJzww+xUZE3A7mjotlql6HUyjEePFb1SWmpPOjlom/G5Ss267veuOw+CfB7OVTz+d1Alx5ldGlodt8fLjJZSNpmrADxurpoRmEYBTLtLERa78NnkY7yDccYXh7jCM4Od6p4pfR+Wbs/Yq6N7KKnyBpMS/pdnfcxhuCPb4vLBOvERs0oQkPf5qcvUUT7VoJYq4gu6bXbwr2H03n6V6Tfs9xcArFFqusNN1KiiYGlfEjphDQbD6NeBcEBF7fEQi5+dB7/7UNLnv5TMJL8hFwzuhug7vYV5mT4uoCJ1uLhDIAHt55GRFqHULV+/pXeL6RvuMIggJmixnZMyBCLe+jC4GD7vWhUBw5h4CC9i4L16Jk/RkhaPf5SavTiHFQ/z04S1gmf5BuaK5IWYNt8SqyTbR0mlIpAm81X9LDIDiXtfxQ4T03C7b7xJr6NNaxkjh767kMXooIqM/Hl7u9orSr3B28KCvBm8Yf1nIxV0D6HiHighdpA2fcimm7eglgVUkngu"
     },
     "OmenFlow": {
       "name": "Omen Flow",
-      "version": "1.0.0.0",
-      "date": "2026-12-03",
+      "version": "1.0.0.1",
+      "date": "2026-12-06",
       "url": "https://app.gumroad.com/library",
       "notes": [
-        "New: Omen Flow, order flow for NinjaTrader 8: footprint, liquidity heatmap and live book, big trades, levels with live verdicts, a dash that reads the flow, and Omen Prism, any candle in 3D",
-        "Best setup: Tick Replay on. The heatmap, live book, book recorder and HIT / PULLED need Level 2 market depth",
+        "New heatmap look, GLOW (Book tab, Heatmap): every level of the order book is lit, dim at the typical size and climbing to white at a wall, with seven color choices (Ember, Ice, Aurora, Lava, Mono, Theme, or your own two colors), a Floor setting for how bright the typical levels glow, and an option to keep the buy / sell colors. The original look stays as OMEN",
+        "Omen Prism's back wall is easier to see: set how far back it sits (Near, Further, Far) and its size (Same, Grows with the distance, Big), a Clearer wall option (darker backing, full-height cells), see-through bars, and with the chart's heatmap on Glow the wall uses the same Glow colors",
+        "Omen Prism's wall on bigger time frames now has the same heat as the chart's heatmap (it no longer adds up the several prices in a row), and a Wall heat setting (Low, Match chart, High) turns it down or up",
+        "Fixed: with Omen Flow installed, Playback (Market Replay) could stay grayed out after connecting and play no bars, on any chart. The background order book recorder now only listens while your live connection is up, so it is off before Playback starts, and picks up again when you reconnect live",
+        "Fixed: in Playback, the heatmap and HIT / PULLED tags could show order book data from later days, far from price. In Playback the heatmap now builds only from the replayed order book",
+        "New: footprint numbers AUTO / OFF (SETUP > BARS > NUMBERS > SHOW). OFF keeps candles at every zoom, so the heatmap and levels stay readable when you zoom in",
+        "Fixed: with Omen Profile on the same chart, the right margin kept changing size on its own and Profile drew over Flow's profile rail. The two tools now share the right edge: Profile sits just left of the rail, and the margin is always your own plus the room both need",
+        "Omen Flow's volume profiles (on the bars and on the rail at the right edge) have a Glow look: each row lit by its volume in Ember, Ice, Aurora, Lava, Mono or your own colors (LEVELS > PROFILES > LOOK)",
+        "New EMBER color set in the colors drawer: orange buyers, magenta sellers and violet levels, so the whole chart matches the heatmap and profiles on Glow Ember. The HVN boxes and tags follow the color set too",
+        "Four more color sets, ICE, AURORA, LAVA and MONO, each matching its Glow colors. Picking EMBER, ICE, AURORA, LAVA or MONO also puts the heatmap and the profiles on Glow in the same colors",
+        "A clearer settings layout: the BARS tab is now FOOTPRINT (when the numbers show, its rows and zoom, imbalances in their own cards); the session profiles, the rail, the heatmap and the live book each have their own row size (no more one setting moving four things); the rail and live book get width knobs; VWAP moved to LEVELS. The footprint and the live book say why they're hidden when they are (zoom in sideways, scroll to the last bar, no book updates while the market is closed)",
+        "Stacked zones have one home: FOOTPRINT > IMBALANCES + STACKS holds the imbalance ratio, the stacked zones switch and a new Min rows knob (how many imbalances in a row make a stack)",
         "After importing, while flat: reload every chart with an Omen tool (F5) or restart NinjaTrader"
       ],
       "pitch": "Order flow: footprint, heatmap, big trades and Prism, any candle in 3D.",
@@ -300,10 +306,10 @@
       "fits": "PositionSizer,OmenRack",
       "lic": "OmenFlow",
       "asm": "OmenFlow",
-      "dll": "https://github.com/omenindicators/omen-updates/releases/download/OmenFlow-1.0.0.0/OmenFlow_NT8_1.0.0.0.dll",
-      "sha256": "cdb3c67c99a3df0b4016d7c55bb0cdb5bf518469f877aba214f3fc7281977fc4",
-      "size": "5751296",
-      "sig": "Zp35ZkWzRMxM2ktjwbf476cp56UA5SRl2/eiS6HgeOZd/tvXMx34jTL3P5rPuvjJK33u8SSBVnvXaFN3dSG4vDxwTE30E3ryN2hrpoykP03II5bbQWOXL+YK74iqDJJ1EESERZZMjOBM7uZ37kvIfbgCLX5iiLAJJC11t1EjyIPTA+nv9USxS/z8T+WSJNrnz/x7JmSIa3DBy+C1UIJLUxtWfycKTSMnWEI9MBjhowXBvpmWCjYlGxuDBfxZbuKSq9kCADPIeq6ukEGCV4IGThrjXPgOFW2KeV+9ingnmnIHaIm5nYE86nVrCV0gbataVxjkXz1oUyFnqYImFM3qzOmP4YLDZ9QDrIj8BIbxeOkrtYSIW2FArLEBeoRCpJJYaFd2DFZpP4Qi029tUthjtocJEnpb5qSk5n4FIw2UKppPAQmpjbSJCTIaff9FveFEO5mvWBISHM2usza28zbf2z84fodttBkEylWGILsjYu08BrKtSc84HPt9R+q7kgDJ"
+      "dll": "https://github.com/omenindicators/omen-updates/releases/download/OmenFlow-1.0.0.1/OmenFlow_NT8_1.0.0.1.dll",
+      "sha256": "1a5d60a1e6b4eaceb868ad384b51e9963c344f6714b7a96d2119f10537f2161c",
+      "size": "5814784",
+      "sig": "VgjD172M1Jr7ZZSLY73QNQMuZWYlymhQHnXyTdX1qU1l4WNYcc19vhqKh8Rtu0DyiGtnz43ymAruOjh+wDZFk2gv4S/c+RIxPfQODK4M86Q6bb7DDMYufSMVD/CRyFJ2TdNc50VSySUdXIxKhy9iDxydz4rPGXERxtkVq2XaC5pdC7MgpIrFi8bguUGzxGbuXRmG61PlKjzZk7RRJYNCz978+w84mltvoiTxmc416EjITC0PODBUpfi4C1UW9X71BsQiPMzsSTF1a8jGQIomBkUcapzZFVOnaTpS41sqswvE/eZfY2+4ZM+2A3ykhqs6mBdxJKdnrX7sISaxIcxTDJARWhy3X6DhXYQxqF/VhEyE6VB58anHWrmeOlwSfBMzTAZdx0xOf4lO5tvA80CYHGrDBHkDYvzH2Cht7ND57vLMPyqPGX8ql5z0PMJQiRNv+LxX/6cMmk4UtiRtlvayZp4Nnk0t7yLr6y5I8YabEwKt3qOent8DL3CrHM6ce6/0"
     }
   }
 }
