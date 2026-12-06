@@ -292,7 +292,7 @@
         "Omen Prism's wall on bigger time frames now has the same heat as the chart's heatmap (it no longer adds up the several prices in a row), and a Wall heat setting (Low, Match chart, High) turns it down or up",
         "Fixed: with Omen Flow installed, Playback (Market Replay) could stay grayed out after connecting and play no bars, on any chart. The background order book recorder now only listens while your live connection is up, so it is off before Playback starts, and picks up again when you reconnect live",
         "Fixed: in Playback, the heatmap and HIT / PULLED tags could show order book data from later days, far from price. In Playback the heatmap now builds only from the replayed order book",
-        "New: footprint numbers AUTO / OFF (SETUP > BARS > NUMBERS > SHOW). OFF keeps candles at every zoom, so the heatmap and levels stay readable when you zoom in",
+        "New: footprint numbers AUTO / OFF (SETUP > FOOTPRINT > FOOTPRINT > SHOW). OFF keeps candles at every zoom, so the heatmap and levels stay readable when you zoom in",
         "Fixed: with Omen Profile on the same chart, the right margin kept changing size on its own and Profile drew over Flow's profile rail. The two tools now share the right edge: Profile sits just left of the rail, and the margin is always your own plus the room both need",
         "Omen Flow's volume profiles (on the bars and on the rail at the right edge) have a Glow look: each row lit by its volume in Ember, Ice, Aurora, Lava, Mono or your own colors (LEVELS > PROFILES > LOOK)",
         "New EMBER color set in the colors drawer: orange buyers, magenta sellers and violet levels, so the whole chart matches the heatmap and profiles on Glow Ember. The HVN boxes and tags follow the color set too",
