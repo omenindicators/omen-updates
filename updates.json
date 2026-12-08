@@ -50,11 +50,11 @@
       "sig": "iXLJnrUOV4iSYMQU8Al0m2+Dn4y68GC3+24jtZ0dhx6IaKKFSei4RZCWGKMdHH2arCACmSVqeh8SuqKJSWj/sbl0uOMV2k39bjxP0LT6OeAZuodYqBHRCq4Y4OAxhQOyFzD88/UK+AZycu5DaSc8lQBMyUQ7JOqyNCOoQdMhfsQfyfho4zUfYqDQ6xfYIdKK7mHnYmlmgTGgkD57HdbpHAcPiZBsTYCD7fyJsz/8AbghMnnG9HGdQdsnziBSSxEbnPaMXrpwyohzm0dPXpjvtVgCEZlVVxmp9+s2/JwZxaT124jesT/mDanOpwOH83/WFabtuduC8j/siwLYO5Xb4oSiA4TxKipYxCTy56EIKTBt76x/b0BJQm9nCqfy2Cc+EzFjkLxOGSaWDbYghkmVdDoPRs9GXe7B9XLG5B65YV+1AmXOydwJBPz5NPtyqgqVguyQmn3HgBDDLyF33PQudj16UxMOF8HcA0Kj9xFE2M5DiZ/238oFlicdiNdyXDoR"
     },
     "PositionSizer": {
-      "version": "1.0.3.0",
-      "date": "2026-12-06",
+      "version": "1.0.3.1",
+      "date": "2026-12-08",
       "notes": [
-        "Omen Rack's + TOOL list shows new Omen tools as soon as they're installed",
-        "Knob names that were cut off in the dashboard now fit",
+        "Flags anchored on the left now start just right of the Omen dashes instead of under them. Folding a dash doesn't move them. You may want to turn PLAN and ORDERS back down after updating",
+        "American English spelling in Omen Sync's messages (canceled)",
         "After importing, while flat: reload every chart with an Omen tool (F5) or restart NinjaTrader"
       ],
       "url": "https://app.gumroad.com/library",
@@ -65,10 +65,10 @@
       "fits": "OmenAccounts,TradingDash,OmenRack",
       "lic": "PositionSizer",
       "asm": "BcnzPositionSizer",
-      "dll": "https://github.com/omenindicators/omen-updates/releases/download/PositionSizer-1.0.3.0/BcnzPositionSizer_NT8_1.0.3.0.dll",
-      "sha256": "c30a489980f6f8f7fd0f9dc6e5de7eac07c3c2d94b733ccfa0ae6cb0d22cb2a1",
-      "size": "5864960",
-      "sig": "lg75ZEAmaDAj33Z4a7CYu+gnRjol081ufmKWNNRpd9sNk3S0rZESWuV1isa/XYMzUg5q71R4M2AIbVEWQknFv+kdJdfl++wy0VW8raucsMcIHeTDp9iRziRj6PpWR+eHxGvey1rGwE/Xdt4t9ncLxRsWn5heB41Wx4EqHtL0MZPzO/WHrP87i3rQaCRY6qiKW+uhzQcE+I1YBNwqrhGYyzY7KsaE+HHJjzjBcVrw1ZWtgsvRf+fDQfntNbh3eDTL8vjwUFY1OxZOwgtzFWVQSpBgmAKmBt77eFD1A6LB6N27Gt1ws3ilnnFEvo8SpG3zlWEkVBp8CUTlRWPleqCEfvhcB3O28n9cWalsAmsUDy5p1sxaJ//lZr9VCJGkZE6p0N75c2Sl5fsxtzu4mjetKijkIffFNEI2ssgIzS+qnhtY7c3vv4eFvGuuq6pEZKHBl8DnHR6+UsZoTKTlhxy0sNDlht8ODNCBY7cptGe6e/YRw700DQHqQ3Qfut6oh6y3"
+      "dll": "https://github.com/omenindicators/omen-updates/releases/download/PositionSizer-1.0.3.1/BcnzPositionSizer_NT8_1.0.3.1.dll",
+      "sha256": "f0413003366d2755b373415fa4effaeeb4f2eee7a55c5e1a78c9c8a2a298ed54",
+      "size": "5865984",
+      "sig": "GYwgy5HnQJXxsp9R7m5pEvElXLU6g52/cb/10nb9srHuiNv9I4soR5escuZISH8s/XD6ZKBcdB0PggkXFKag2kTy9T/r8nKQtxuC6YQOFTnD228yW6WLnKl9qeUwjxloQFGXoX/YvdkrPvFyjk2QaCueL2JALl5zQcuINW+MRjZXo7UuGBkvQYHmXzl+pEi8+d6iDrvTSVp0kQXo/v/NSOvfUUlw93zYooKnFyznIxWngSk87eqnT3MYUCwlXuk6C0aTjdvbk2pMPi9NXKpHLqHbQEPQ4R+CqXU/PxaSoXSdfJGG51JusD8cdMhr/bfQBKlDEbcU9boXg359gLXombKZoRaWWZUHY8GB4B2T9Jal7/Ps+TEmp5g8BMm3bRJ6Lo7um2dhzFbCxyWnyZEeJ8dmI5nXTjEBtlBL6SUhbm1hgYeZ/H8xOEas2UqAHu3pUF3QIsIno+MQ1uIsMVfQbXdA0MdV+2/Am3lAqBiAIgjmPewI61zmqKr2qv35Cc0z"
     },
     "DRWindow": {
       "version": "1.0.0.9",
@@ -283,22 +283,14 @@
     },
     "OmenFlow": {
       "name": "Omen Flow",
-      "version": "1.0.0.1",
-      "date": "2026-12-06",
+      "version": "1.0.0.2",
+      "date": "2026-12-08",
       "url": "https://app.gumroad.com/library",
       "notes": [
-        "New heatmap look, GLOW (Book tab, Heatmap): every level of the order book is lit, dim at the typical size and climbing to white at a wall, with seven color choices (Ember, Ice, Aurora, Lava, Mono, Theme, or your own two colors), a Floor setting for how bright the typical levels glow, and an option to keep the buy / sell colors. The original look stays as OMEN",
-        "Omen Prism's back wall is easier to see: set how far back it sits (Near, Further, Far) and its size (Same, Grows with the distance, Big), a Clearer wall option (darker backing, full-height cells), see-through bars, and with the chart's heatmap on Glow the wall uses the same Glow colors",
-        "Omen Prism's wall on bigger time frames now has the same heat as the chart's heatmap (it no longer adds up the several prices in a row), and a Wall heat setting (Low, Match chart, High) turns it down or up",
-        "Fixed: with Omen Flow installed, Playback (Market Replay) could stay grayed out after connecting and play no bars, on any chart. The background order book recorder now only listens while your live connection is up, so it is off before Playback starts, and picks up again when you reconnect live",
-        "Fixed: in Playback, the heatmap and HIT / PULLED tags could show order book data from later days, far from price. In Playback the heatmap now builds only from the replayed order book",
-        "New: footprint numbers AUTO / OFF (SETUP > FOOTPRINT > FOOTPRINT > SHOW). OFF keeps candles at every zoom, so the heatmap and levels stay readable when you zoom in",
-        "Fixed: with Omen Profile on the same chart, the right margin kept changing size on its own and Profile drew over Flow's profile rail. The two tools now share the right edge: Profile sits just left of the rail, and the margin is always your own plus the room both need",
-        "Omen Flow's volume profiles (on the bars and on the rail at the right edge) have a Glow look: each row lit by its volume in Ember, Ice, Aurora, Lava, Mono or your own colors (LEVELS > PROFILES > LOOK)",
-        "New EMBER color set in the colors drawer: orange buyers, magenta sellers and violet levels, so the whole chart matches the heatmap and profiles on Glow Ember. The HVN boxes and tags follow the color set too",
-        "Four more color sets, ICE, AURORA, LAVA and MONO, each matching its Glow colors. Picking EMBER, ICE, AURORA, LAVA or MONO also puts the heatmap and the profiles on Glow in the same colors",
-        "A clearer settings layout: the BARS tab is now FOOTPRINT (when the numbers show, its rows and zoom, imbalances in their own cards); the session profiles, the rail, the heatmap and the live book each have their own row size (no more one setting moving four things); the rail and live book get width knobs; VWAP moved to LEVELS. The footprint and the live book say why they're hidden when they are (zoom in sideways, scroll to the last bar, no book updates while the market is closed)",
-        "Stacked zones have one home: FOOTPRINT > IMBALANCES + STACKS holds the imbalance ratio, the stacked zones switch and a new Min rows knob (how many imbalances in a row make a stack)",
+        "Session profiles go on the bars or AT THE RIGHT (SESSION PROFILES > WHERE). At the right, today's profile is pinned beside the rail with its own width, and the level labels move to its left so nothing covers them",
+        "The DAY profile still shows when the day's 6 PM start is scrolled off screen",
+        "Smoother on a live chart: the mouse no longer slowly gets laggy over a session. The heatmap now costs the same however much history is on screen",
+        "American English spelling in the settings and hover text (color, gray, canceled)",
         "After importing, while flat: reload every chart with an Omen tool (F5) or restart NinjaTrader"
       ],
       "pitch": "Order flow: footprint, heatmap, big trades and Prism, any candle in 3D.",
@@ -306,10 +298,10 @@
       "fits": "PositionSizer,OmenRack",
       "lic": "OmenFlow",
       "asm": "OmenFlow",
-      "dll": "https://github.com/omenindicators/omen-updates/releases/download/OmenFlow-1.0.0.1/OmenFlow_NT8_1.0.0.1.dll",
-      "sha256": "1a5d60a1e6b4eaceb868ad384b51e9963c344f6714b7a96d2119f10537f2161c",
-      "size": "5814784",
-      "sig": "VgjD172M1Jr7ZZSLY73QNQMuZWYlymhQHnXyTdX1qU1l4WNYcc19vhqKh8Rtu0DyiGtnz43ymAruOjh+wDZFk2gv4S/c+RIxPfQODK4M86Q6bb7DDMYufSMVD/CRyFJ2TdNc50VSySUdXIxKhy9iDxydz4rPGXERxtkVq2XaC5pdC7MgpIrFi8bguUGzxGbuXRmG61PlKjzZk7RRJYNCz978+w84mltvoiTxmc416EjITC0PODBUpfi4C1UW9X71BsQiPMzsSTF1a8jGQIomBkUcapzZFVOnaTpS41sqswvE/eZfY2+4ZM+2A3ykhqs6mBdxJKdnrX7sISaxIcxTDJARWhy3X6DhXYQxqF/VhEyE6VB58anHWrmeOlwSfBMzTAZdx0xOf4lO5tvA80CYHGrDBHkDYvzH2Cht7ND57vLMPyqPGX8ql5z0PMJQiRNv+LxX/6cMmk4UtiRtlvayZp4Nnk0t7yLr6y5I8YabEwKt3qOent8DL3CrHM6ce6/0"
+      "dll": "https://github.com/omenindicators/omen-updates/releases/download/OmenFlow-1.0.0.2/OmenFlow_NT8_1.0.0.2.dll",
+      "sha256": "2511b497616f5db8501698b6b6edbd5ebf1da44ef5427188dd5d76207bb1c289",
+      "size": "5820928",
+      "sig": "CYfO7bLs6kAqEnn50XdUW7tzMvby0FPm7jwgURlGjr+jTSQ25liadJqfqD8i9bGx7G9vuk68VEaQ6PYCYloJ3FgNXmJQFyrUUw+vNTUtrBO1C1HQvEUSn54WI+9VSbfVfUseX77hrE8V29eCIZWlJs1wni1IHPaC5d4HHy7b+IOQEj5PDhYhw7xWLD1FM5TLaLCcJbSGIHoLej7pqlZNJLFCHDG+6nynxnSc2sbXp6rxtfORKmpztW2dAHYBZVgshcKWQaZOeoy5L2PBkwt6Jn5XRQwzL2fSIwhxMe5SkNmF3qlNH8YqsCjSjN98G9Ocb60pC/okqvHAewOMEczufaiJkdNUeymAlghqLLVIlWGTxoNgY0TSN3yvtI/fZ2gqiOw3wAWaDC9E+B1UBU9VNoUBRjzo675+njyMwBmLJTTjyCncfxx1wKqIrbwdjb4U2fjVFmBa+OKx9/W10Uk5cW4+QgffwJuZ89OU4nXBYBs8rwongiOsQXiUPUtdTNRb"
     }
   }
 }
