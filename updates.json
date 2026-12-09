@@ -163,6 +163,15 @@
       ],
       "url": "https://app.gumroad.com/library"
     },
+    "OmenLivePrice": {
+      "version": "1.0.0.0",
+      "date": "2026-12-09",
+      "notes": [
+        "First release: one line across the chart at the last traded price that keeps up with fast markets, moved on every trade without waiting for the chart to redraw",
+        "After importing, while flat: reload every chart with an Omen tool (F5) or restart NinjaTrader"
+      ],
+      "url": "https://app.gumroad.com/library"
+    },
     "OmenGlide": {
       "version": "1.0.0.0",
       "date": "2026-12-02",
