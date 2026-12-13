@@ -50,11 +50,18 @@
       "sig": "iXLJnrUOV4iSYMQU8Al0m2+Dn4y68GC3+24jtZ0dhx6IaKKFSei4RZCWGKMdHH2arCACmSVqeh8SuqKJSWj/sbl0uOMV2k39bjxP0LT6OeAZuodYqBHRCq4Y4OAxhQOyFzD88/UK+AZycu5DaSc8lQBMyUQ7JOqyNCOoQdMhfsQfyfho4zUfYqDQ6xfYIdKK7mHnYmlmgTGgkD57HdbpHAcPiZBsTYCD7fyJsz/8AbghMnnG9HGdQdsnziBSSxEbnPaMXrpwyohzm0dPXpjvtVgCEZlVVxmp9+s2/JwZxaT124jesT/mDanOpwOH83/WFabtuduC8j/siwLYO5Xb4oSiA4TxKipYxCTy56EIKTBt76x/b0BJQm9nCqfy2Cc+EzFjkLxOGSaWDbYghkmVdDoPRs9GXe7B9XLG5B65YV+1AmXOydwJBPz5NPtyqgqVguyQmn3HgBDDLyF33PQudj16UxMOF8HcA0Kj9xFE2M5DiZ/238oFlicdiNdyXDoR"
     },
     "PositionSizer": {
-      "version": "1.0.3.1",
-      "date": "2026-12-08",
+      "version": "1.0.3.3",
+      "date": "2026-12-13",
       "notes": [
-        "Flags anchored on the left now start just right of the Omen dashes instead of under them. Folding a dash doesn't move them. You may want to turn PLAN and ORDERS back down after updating",
-        "American English spelling in Omen Sync's messages (canceled)",
+        "With Sync on several charts of the same contract, the trail stays the same on all of them: change it on one chart and every other dash shows it straight away",
+        "The trail always works from the newest price. It never moves a stop off a price more than a second old, and says so in the Output window when the feed runs behind",
+        "New in COPY TRADER: KEEP COPIES IN STEP (on by default). A copy that's out of step for more than a second is put back at market by itself, shown as FIXING, then FIXED BY SYNC. If two fixes don't settle it, its row turns red and waits for you. A copy on the opposite side of the master is closed, never re-opened",
+        "New in COPY TRADER: CLOSE AT ONCE WHEN A STOP IS PASSED (on by default). A copy's piece whose stop the price has already passed closes at market straight away",
+        "Copies no longer wait on a slow broker: a master stop or target move the broker hasn't confirmed within a second moves the copies anyway. If the broker refuses it, the copies go back",
+        "Fixed: a new trade could start with the trail already moved up to the price",
+        "ADD TARGETS also shows when only part of a position has no targets, and adds them to that part only",
+        "Sync on two charts of the same contract with different masters: each chart looks after only its own master's copies. Playback and live or sim accounts are never mixed",
+        "Guard > Pick a plan: the built-in plan list matches the firms' current plans (checked Dec 13). Funded Futures Family is listed only as Funded Family One, and a plan picked before a rename is found under its new name, with RE-APPLY when its rules changed",
         "After importing, while flat: reload every chart with an Omen tool (F5) or restart NinjaTrader"
       ],
       "url": "https://app.gumroad.com/library",
@@ -65,10 +72,10 @@
       "fits": "OmenAccounts,TradingDash,OmenRack",
       "lic": "PositionSizer",
       "asm": "BcnzPositionSizer",
-      "dll": "https://github.com/omenindicators/omen-updates/releases/download/PositionSizer-1.0.3.1/BcnzPositionSizer_NT8_1.0.3.1.dll",
-      "sha256": "f0413003366d2755b373415fa4effaeeb4f2eee7a55c5e1a78c9c8a2a298ed54",
-      "size": "5865984",
-      "sig": "GYwgy5HnQJXxsp9R7m5pEvElXLU6g52/cb/10nb9srHuiNv9I4soR5escuZISH8s/XD6ZKBcdB0PggkXFKag2kTy9T/r8nKQtxuC6YQOFTnD228yW6WLnKl9qeUwjxloQFGXoX/YvdkrPvFyjk2QaCueL2JALl5zQcuINW+MRjZXo7UuGBkvQYHmXzl+pEi8+d6iDrvTSVp0kQXo/v/NSOvfUUlw93zYooKnFyznIxWngSk87eqnT3MYUCwlXuk6C0aTjdvbk2pMPi9NXKpHLqHbQEPQ4R+CqXU/PxaSoXSdfJGG51JusD8cdMhr/bfQBKlDEbcU9boXg359gLXombKZoRaWWZUHY8GB4B2T9Jal7/Ps+TEmp5g8BMm3bRJ6Lo7um2dhzFbCxyWnyZEeJ8dmI5nXTjEBtlBL6SUhbm1hgYeZ/H8xOEas2UqAHu3pUF3QIsIno+MQ1uIsMVfQbXdA0MdV+2/Am3lAqBiAIgjmPewI61zmqKr2qv35Cc0z"
+      "dll": "https://github.com/omenindicators/omen-updates/releases/download/PositionSizer-1.0.3.3/BcnzPositionSizer_NT8_1.0.3.3.dll",
+      "sha256": "254a4a14adeb6d846b9c844c80d99928bd0fd6c50f2fbd31766ba726d874ffd0",
+      "size": "5896704",
+      "sig": "j2GSqmnZ2PsY3VN/hxi2ecY6tdLyjaBFkh7vE12YsWPHaUEpTqmEGjkjhiZodAYZmtAI3dCGXcVhGxZITPpica6Tec/D5N6JazK8hQaHgspJHlVAJJ4gy3+1oKt+1grTznPVG97edLGeRIc32SJfKQrP7Sq8DPffHm6NHOIXzaDFFy8CotNFi4LO9tACju1QNvucHEsrxWKSeQ6DffCezx/F7ACG2tOL8uBjRKJ97JgxXVxGMNrhJ0QCqnG2H3LQyhg3zK8LTQkws9bvwcIjZbWtxZC7CzmvA/XKKmRQDK+iNmLappMXJBAiCKX+386M+oXDdelauFZyE335oXx5QJhocOIK0/MJCbgKMgq4Hyj5MBwv/DRtiEsuGGPB0HFnFQN2TqI/rqchx7jf3jZsmamUWLN1gkqlWE9EYwmdVtVqqXPbSa0PnvWjT5wjlHWo9eVmxx6O6xu8g9Ghrtma4fpMcuvqVffVZUeGabVH9xPuXRwvwIRH2nMX9pVzQTBc"
     },
     "DRWindow": {
       "version": "1.0.0.9",
@@ -149,16 +156,13 @@
       "url": "https://app.gumroad.com/library"
     },
     "OmenProfile": {
-      "version": "1.0.0.1",
-      "date": "2026-12-06",
+      "version": "1.0.0.2",
+      "date": "2026-12-13",
       "notes": [
-        "Exact volume now always counts every trade at its own price. A chart that had Omen Profile set to update on price change booked trades at an unchanged price one tick off",
-        "Fixed: with another Omen tool that makes room on the right (Omen Flow), reloading the chart could leave a huge empty right margin, a different size each time. Each tool now adds and removes only its own width",
-        "A fixed range that starts before the chart's loaded days now shows a note to load more days instead of a partial profile",
-        "New: pick the side for the BESIDE profile, LEFT or RIGHT (TUNE > PROFILE > WHERE, or the SHOW board). On the left it sits at the chart's left edge, over the oldest candles on screen",
-        "Fixed: with Omen Flow on the chart, Omen Profile beside price drew over Flow's profile rail, and the right margin kept changing size on its own. Profile now sits just left of Flow's rail, and the margin is always your own plus the room the two tools need",
-        "New: HEAT colors use the same gradients as Omen Flow's Glow heatmap: Ember, Ice, Aurora, Lava, Mono, or your own two colors, with the busiest rows running to white (TUNE > STYLE > HEAT COLORS)",
-        "The profile's rows are more solid by default (opacity 85%, was 55%). Charts already set up keep their own setting; turn OPACITY up in TUNE > PROFILE",
+        "New: TICK HISTORY (TUNE > SESSION, on by default). Without Tick Replay, Profile fetches the ticks for the profile on screen in the background and counts every trade at its own price, so the profile is exact without slowing the chart",
+        "A line at the chart's top left says when the profile is spread over each candle instead of counted from trades, and why",
+        "In Playback the data connection sends no tick history, so the profile is spread over each candle there and the line at the top left says so",
+        "American English in a hover text (gray)",
         "After importing, while flat: reload every chart with an Omen tool (F5) or restart NinjaTrader"
       ],
       "url": "https://app.gumroad.com/library"
