@@ -50,18 +50,13 @@
       "sig": "iXLJnrUOV4iSYMQU8Al0m2+Dn4y68GC3+24jtZ0dhx6IaKKFSei4RZCWGKMdHH2arCACmSVqeh8SuqKJSWj/sbl0uOMV2k39bjxP0LT6OeAZuodYqBHRCq4Y4OAxhQOyFzD88/UK+AZycu5DaSc8lQBMyUQ7JOqyNCOoQdMhfsQfyfho4zUfYqDQ6xfYIdKK7mHnYmlmgTGgkD57HdbpHAcPiZBsTYCD7fyJsz/8AbghMnnG9HGdQdsnziBSSxEbnPaMXrpwyohzm0dPXpjvtVgCEZlVVxmp9+s2/JwZxaT124jesT/mDanOpwOH83/WFabtuduC8j/siwLYO5Xb4oSiA4TxKipYxCTy56EIKTBt76x/b0BJQm9nCqfy2Cc+EzFjkLxOGSaWDbYghkmVdDoPRs9GXe7B9XLG5B65YV+1AmXOydwJBPz5NPtyqgqVguyQmn3HgBDDLyF33PQudj16UxMOF8HcA0Kj9xFE2M5DiZ/238oFlicdiNdyXDoR"
     },
     "PositionSizer": {
-      "version": "1.0.3.3",
-      "date": "2026-12-13",
+      "version": "1.0.3.4",
+      "date": "2026-12-20",
       "notes": [
-        "With Sync on several charts of the same contract, the trail stays the same on all of them: change it on one chart and every other dash shows it straight away",
-        "The trail always works from the newest price. It never moves a stop off a price more than a second old, and says so in the Output window when the feed runs behind",
-        "New in COPY TRADER: KEEP COPIES IN STEP (on by default). A copy that's out of step for more than a second is put back at market by itself, shown as FIXING, then FIXED BY SYNC. If two fixes don't settle it, its row turns red and waits for you. A copy on the opposite side of the master is closed, never re-opened",
-        "New in COPY TRADER: CLOSE AT ONCE WHEN A STOP IS PASSED (on by default). A copy's piece whose stop the price has already passed closes at market straight away",
-        "Copies no longer wait on a slow broker: a master stop or target move the broker hasn't confirmed within a second moves the copies anyway. If the broker refuses it, the copies go back",
-        "Fixed: a new trade could start with the trail already moved up to the price",
-        "ADD TARGETS also shows when only part of a position has no targets, and adds them to that part only",
-        "Sync on two charts of the same contract with different masters: each chart looks after only its own master's copies. Playback and live or sim accounts are never mixed",
-        "Guard > Pick a plan: the built-in plan list matches the firms' current plans (checked Dec 13). Funded Futures Family is listed only as Funded Family One, and a plan picked before a rename is found under its new name, with RE-APPLY when its rules changed",
+        "New: the OCO straddle can wait for its moment. Right-click the OCO key to place it NOW, AT BAR CLOSE or AT A TIME (to the second, once or every trading day), around the price or outside the last bar. While it waits it follows the price; drag it to pin it",
+        "Fixed: reloading a chart with Sync on (or a compile) could freeze the charts and the data feed. Sync now starts its price feeds in the background, so a reload never waits on them",
+        "Fixed: with some mouse or helper apps running (Logitech Options+ for one), the chart and the mouse could stick for a moment several times a minute while a trade was open",
+        "Guard > Pick a plan: the built-in plan list matches the firms' current plans (checked Dec 20), including three new plans",
         "After importing, while flat: reload every chart with an Omen tool (F5) or restart NinjaTrader"
       ],
       "url": "https://app.gumroad.com/library",
@@ -72,10 +67,10 @@
       "fits": "OmenAccounts,TradingDash,OmenRack",
       "lic": "PositionSizer",
       "asm": "BcnzPositionSizer",
-      "dll": "https://github.com/omenindicators/omen-updates/releases/download/PositionSizer-1.0.3.3/BcnzPositionSizer_NT8_1.0.3.3.dll",
-      "sha256": "254a4a14adeb6d846b9c844c80d99928bd0fd6c50f2fbd31766ba726d874ffd0",
-      "size": "5896704",
-      "sig": "j2GSqmnZ2PsY3VN/hxi2ecY6tdLyjaBFkh7vE12YsWPHaUEpTqmEGjkjhiZodAYZmtAI3dCGXcVhGxZITPpica6Tec/D5N6JazK8hQaHgspJHlVAJJ4gy3+1oKt+1grTznPVG97edLGeRIc32SJfKQrP7Sq8DPffHm6NHOIXzaDFFy8CotNFi4LO9tACju1QNvucHEsrxWKSeQ6DffCezx/F7ACG2tOL8uBjRKJ97JgxXVxGMNrhJ0QCqnG2H3LQyhg3zK8LTQkws9bvwcIjZbWtxZC7CzmvA/XKKmRQDK+iNmLappMXJBAiCKX+386M+oXDdelauFZyE335oXx5QJhocOIK0/MJCbgKMgq4Hyj5MBwv/DRtiEsuGGPB0HFnFQN2TqI/rqchx7jf3jZsmamUWLN1gkqlWE9EYwmdVtVqqXPbSa0PnvWjT5wjlHWo9eVmxx6O6xu8g9Ghrtma4fpMcuvqVffVZUeGabVH9xPuXRwvwIRH2nMX9pVzQTBc"
+      "dll": "https://github.com/omenindicators/omen-updates/releases/download/PositionSizer-1.0.3.4/BcnzPositionSizer_NT8_1.0.3.4.dll",
+      "sha256": "b703b6bf581fc7f832531b45aed3a43916651ae00d8828a3818938d25221c657",
+      "size": "5916160",
+      "sig": "N3Fo/ODwjBnHnSdZYyjmUNS2hMhx+grAIf9TFF1Y03dfILLVt7U7OQ0sVvCv9tqGPtFKwafZOmMHY+2+++10xpcxU0mYS2a+YG04zIRKsieZT4sFwhfjSCs4OIG+QleFgRmnfEuAPtWDskogvb8Zr57Jczd5vCtkDsAIoQzZbn+2MIB7M+YP5ek837QOehHrjMhrF0oZZgI1S7yZjMJdUX1KtnUTyklAamqLv1f9PmDlsHxvZcDFGwnREktiqnZGIpvgBxzQ+VV+D53hw85NdWYdqlQagK4+n+k4rtaCfqLuWLtJb2KqXaPZhi00bWkddMOnfaKcYX8Rz/p/ZbrSaqZbMbyYs5SD+VZQHuVWSIHXJggWcgUsghkdlJcJw+VHMqYHHk9ZuXPKxz4tGSnttXJ6E5k8Q/rW91nghDCbyEtbValMyICl5Ai3YeGeIpI2I+c3z5O+gP3Zv5Tv/ESLGq3AFlDZEc29Ghv6teyQ69OwVKUOu5gnHUi5uhb+6L7J"
     },
     "DRWindow": {
       "version": "1.0.0.9",
@@ -296,14 +291,13 @@
     },
     "OmenFlow": {
       "name": "Omen Flow",
-      "version": "1.0.0.2",
-      "date": "2026-12-08",
+      "version": "1.0.0.3",
+      "date": "2026-12-20",
       "url": "https://app.gumroad.com/library",
       "notes": [
-        "Session profiles go on the bars or AT THE RIGHT (SESSION PROFILES > WHERE). At the right, today's profile is pinned beside the rail with its own width, and the level labels move to its left so nothing covers them",
-        "The DAY profile still shows when the day's 6 PM start is scrolled off screen",
-        "Smoother on a live chart: the mouse no longer slowly gets laggy over a session. The heatmap now costs the same however much history is on screen",
-        "American English spelling in the settings and hover text (color, gray, canceled)",
+        "New: HEAT MEMORY (BOOK tab). Flow remembers where size kept resting in the order book over the last 1, 2 or 4 hours or the whole session, and shows it as a glow behind today's profile at the right, so busy prices still show when no bar is there",
+        "New: heat ZONES (BOOK tab > HEAT MEMORY). Prices where big size rested on 2 or more separate visits: each visit lit in its heat color, how many visits and how long ago beside the matching HVN label, and NOW when price comes back and big size rests there again. SWEEP runs a soft glow along each zone",
+        "Heat memory and the zones can stay on with the heatmap hidden (WITH THE HEATMAP OFF TOO), so you see just the candles and the glowing zones",
         "After importing, while flat: reload every chart with an Omen tool (F5) or restart NinjaTrader"
       ],
       "pitch": "Order flow: footprint, heatmap, big trades and Prism, any candle in 3D.",
@@ -311,10 +305,10 @@
       "fits": "PositionSizer,OmenRack",
       "lic": "OmenFlow",
       "asm": "OmenFlow",
-      "dll": "https://github.com/omenindicators/omen-updates/releases/download/OmenFlow-1.0.0.2/OmenFlow_NT8_1.0.0.2.dll",
-      "sha256": "2511b497616f5db8501698b6b6edbd5ebf1da44ef5427188dd5d76207bb1c289",
-      "size": "5820928",
-      "sig": "CYfO7bLs6kAqEnn50XdUW7tzMvby0FPm7jwgURlGjr+jTSQ25liadJqfqD8i9bGx7G9vuk68VEaQ6PYCYloJ3FgNXmJQFyrUUw+vNTUtrBO1C1HQvEUSn54WI+9VSbfVfUseX77hrE8V29eCIZWlJs1wni1IHPaC5d4HHy7b+IOQEj5PDhYhw7xWLD1FM5TLaLCcJbSGIHoLej7pqlZNJLFCHDG+6nynxnSc2sbXp6rxtfORKmpztW2dAHYBZVgshcKWQaZOeoy5L2PBkwt6Jn5XRQwzL2fSIwhxMe5SkNmF3qlNH8YqsCjSjN98G9Ocb60pC/okqvHAewOMEczufaiJkdNUeymAlghqLLVIlWGTxoNgY0TSN3yvtI/fZ2gqiOw3wAWaDC9E+B1UBU9VNoUBRjzo675+njyMwBmLJTTjyCncfxx1wKqIrbwdjb4U2fjVFmBa+OKx9/W10Uk5cW4+QgffwJuZ89OU4nXBYBs8rwongiOsQXiUPUtdTNRb"
+      "dll": "https://github.com/omenindicators/omen-updates/releases/download/OmenFlow-1.0.0.3/OmenFlow_NT8_1.0.0.3.dll",
+      "sha256": "66a5a38c6514de9f5cf0a8e0f5e1dcc63908f50c0b29158b53624f3bd39ff65e",
+      "size": "5854720",
+      "sig": "D8PsBROMRuAN4fukE2514qp3uxQnKzehoQEA3wRAwXY+PfjbfqFwqVxa9WkqfUo+LCYr1zSEo/8siKkuH+095WWY75YL2BSrKHoFjDDHES2/kykj5g9/a8f8cAXvT3ifXDeGJCRJNfDF2l9ZU1IO9luoskPRzLw/wQ83YNpEzZCi3ZiL0VA2YDVtPWUfgVltOEV6++Vf66dm/y97SDaVn4RFEynZ3HjEslWBYl6rgDB0uQgfZ9QizWO51hNj7XtlObxZHPFv4LNFw0rixkYrdod5PzWChqW5dGvsO4UHmmdXv/hTSfUfDBP82lf42vU2SR6VYwIORrWYTJQ5IAWRZZr3P/IW0dYalafGFghJXNNJkzMOE/W7CWy6kw6cRhUCP72KMYSmZofPA+ncwOs9EUNfu8pZyRPFpY2gpKo1hQVxGRRrEBkqJLcSV3QCMicAOjc1YXBzDq606uwuwjhQB/JL7mGKTiN+Zuq+qV8FYn7tiKJHRxRsX0+5TNI5U7tu"
     }
   }
 }
